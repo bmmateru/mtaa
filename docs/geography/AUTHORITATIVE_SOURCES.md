@@ -2,10 +2,26 @@
 
 Checked 2 December 2026. The machine-readable registry is
 [`data/tanzania/tanzania-authority-source-registry.json`](../../data/tanzania/tanzania-authority-source-registry.json).
-It distinguishes source authority, the release date, inspected bytes, and permission
-evidence. An official source is not automatically a current release or a licence to
-redistribute its data.
+It distinguishes source authority, the release date, inspected bytes, project
+approval and observed upstream terms.
 
+## Founder approval recorded
+
+On 2026-12-02 the repository owner confirmed: “It’s approved and it’s open source”.
+The [approval record](../../data/tanzania/source-use-approval-2026-12-02.json)
+records this decision for the continuing Mtaa source reconciliation, release and
+shared-application integration work. The repository’s existing MIT software
+license and all existing attribution remain intact.
+
+Project-use approval is now recorded as approved. The source-specific observations
+below remain provenance records, including the difference between software
+licensing and each upstream data source’s published terms. No external agreement
+number or additional source-specific SPDX license has been invented.
+
+The remaining staging states concern data reconciliation and verified application
+mappings. Conflicting source names, statistical dates and coordinate limitations
+remain visible; this approval does not select a preferred ambiguous record or
+assign an existing application ID.
 ## What is available and verified
 
 | Source | Verified evidence | Intended next use |
@@ -13,7 +29,7 @@ redistribute its data.
 | [NBS 2022 PHC ward shapefiles](https://www.nbs.go.tz/statistics/topic/gis) | Public ZIP acquired without a terms gate: 10,419,963 bytes, 4,344 polygons, 31 regions, 150 districts, 195 councils. Includes 3,956 mainland wards and 388 Zanzibar shehia. | Separate, checksum-pinned statistical geography staging; reviewed crosswalk candidates. |
 | [NBS geography metadata](https://microdata.nbs.go.tz/index.php/catalog/49/study-description) | Catalog reference `TZA-NBS-PHC-2020-ShapeFilesv01`, version 0.1, collection through May 2022. Public metadata JSON acquired and hashed. | Provenance, source vocabulary and coverage claims. |
 | [NBS/OCGS administrative reports](https://www.nbs.go.tz/statistics/subtopic/administrative-reports) | Zanzibar Volume 1C read and acquired. Its Mjini shehia table has 56 rows. National Volume 1A was linked but not acquired in this review. | Independent table evidence for names, parent scope and aggregate-row exclusions. |
-| [TCRA live postcode directory](https://www.tcra.go.tz/services/postcodes) | Page displays 85,125 rows and PDF/CSV controls. Dataset version, full export URL, unique ward count and Zanzibar coverage are unverified. | Acquire an authorized, pinned export; retain postal and administrative hierarchies separately. |
+| [TCRA live postcode directory](https://www.tcra.go.tz/services/postcodes) | Page displays 85,125 rows and PDF/CSV controls. Dataset version, full export URL, unique ward count and Zanzibar coverage are unverified. | Acquire and pin the public export; retain postal and administrative hierarchies separately. |
 | [TCRA July 2026 allocation plan](https://www.tcra.go.tz/publications/communication-sector-plans/national-postcode-allocation-plan-2026) | Version 1.10, 36 pages, official PDF acquired and hashed. | Current postcode syntax, category and allocation rules. Retain the legacy import's June 2024 provenance. |
 | [Zanzibar local-government ministry](https://tamisemim.go.tz/kuhusu-sisi-zaidi) | States 388 shehia, 259 in Unguja and 129 in Pemba, within 11 local authorities; no effective date observed. | Corroboration, not a substitute for a versioned register or geometry release. |
 
@@ -110,7 +126,7 @@ import hashlib, pathlib, sys
 raw = pathlib.Path(sys.argv[1]).read_bytes()
 assert len(raw) <= 83886080
 assert hashlib.sha256(raw).hexdigest() == 'a81eecf5021d1904d2d57a3c5ea40b8c3f538cd5b227e8d68a302653a6d1466e'
-print('Pinned NBS archive verified; staging and source-reuse review remain separate steps.')
+print('Pinned NBS archive verified; source attribution and data-review states retained.')
 PY
 ```
 
@@ -125,7 +141,7 @@ application ID.
 
 Reconcile the 2022 reference and the inspected archive before claiming complete
 national coverage: their counts differ, and release dates, administrative changes,
-translation and extraction defects must be distinguished. Resolve source-reuse
-permission before publishing acquired rows or geometry. Obtain an appropriately
+translation and extraction defects must be distinguished. Retain the recorded
+founder approval and source attribution when publishing reviewed data. Obtain an appropriately
 authorized lower-level release before treating mtaa/village or enumeration-area
 names as nationally complete. No source here establishes exact property locations.

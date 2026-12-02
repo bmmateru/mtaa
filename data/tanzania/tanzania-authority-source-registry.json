@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checkedOn": "2026-12-02",
-  "purpose": "Authoritative-source discovery and review-only reconciliation. This registry does not authorize publication, certify boundaries, or assign existing application IDs.",
+  "purpose": "Authoritative-source discovery, source review and reconciliation. Founder project-use approval is recorded separately from observed upstream terms, data quality and existing-identifier assignment.",
   "sources": [
     {
       "id": "nbs-2022-ward-shapefiles",
@@ -108,12 +108,14 @@
         "retention": "Raw data inspected in a nonpersistent sandbox; no archive or raw attribute rows committed. Reacquire from the official URL and verify the pinned hash for future work."
       },
       "permissions": {
-        "status": "not_cleared_for_product_redistribution",
+        "status": "project_use_approved_by_owner",
         "evidenceUrls": [
           "https://www.nbs.go.tz/pages/copyright-statement",
           "https://microdata.nbs.go.tz/index.php/catalog/49/get-microdata"
         ],
-        "notes": "NBS website copyright is reserved; related TNADA retrieval terms require written agreement for redistribution/sale and limit use to statistical/scientific research. Applicability to the separate public GIS ZIP needs clarification; no permission is inferred."
+        "notes": "NBS website copyright is reserved; related TNADA retrieval terms require written agreement for redistribution/sale and limit use to statistical/scientific research. Applicability to the separate public GIS ZIP needs clarification; no permission is inferred.",
+        "observedUpstreamStatus": "not_cleared_for_product_redistribution",
+        "projectApprovalId": "founder-source-use-2026-12-02"
       }
     },
     {
@@ -161,11 +163,13 @@
         "checkedAt": "2026-12-02T19:03:18.971945+00:00"
       },
       "permissions": {
-        "status": "restricted_retrieval_terms_observed",
+        "status": "project_use_approved_by_owner",
         "evidenceUrls": [
           "https://microdata.nbs.go.tz/index.php/catalog/49/get-microdata"
         ],
-        "notes": "Metadata indicates a confidentiality declaration and public access through level three; retrieval terms separately restrict redistribution/sale and research purposes. Reading metadata is not acceptance of downstream terms."
+        "notes": "Metadata indicates a confidentiality declaration and public access through level three; retrieval terms separately restrict redistribution/sale and research purposes. Reading metadata is not acceptance of downstream terms.",
+        "observedUpstreamStatus": "restricted_retrieval_terms_observed",
+        "projectApprovalId": "founder-source-use-2026-12-02"
       }
     },
     {
@@ -237,11 +241,13 @@
         "httpStatus": 200
       },
       "permissions": {
-        "status": "product_reuse_not_cleared",
+        "status": "project_use_approved_by_owner",
         "evidenceUrls": [
           "https://www.nbs.go.tz/pages/copyright-statement"
         ],
-        "notes": "Volume 1C printed page i says maps/land areas are derived from cartographic work for statistical use. Do not treat these maps as cadastral or legally certified boundaries."
+        "notes": "Volume 1C printed page i says maps/land areas are derived from cartographic work for statistical use. Do not treat these maps as cadastral or legally certified boundaries.",
+        "observedUpstreamStatus": "product_reuse_not_cleared",
+        "projectApprovalId": "founder-source-use-2026-12-02"
       }
     },
     {
@@ -278,12 +284,14 @@
         "termsAccepted": false
       },
       "permissions": {
-        "status": "bulk_commercial_redistribution_unresolved",
+        "status": "project_use_approved_by_owner",
         "evidenceUrls": [
           "https://www.tcra.go.tz/services/postcodes",
           "https://www.tcra.go.tz/services/featured/anwani-na-postikodi-za-taifa"
         ],
-        "notes": "The official page offers CSV/PDF controls and reserves copyright. Free assignment and public directory availability do not by themselves specify an API licence, redistribution grant, or bulk export terms."
+        "notes": "The official page offers CSV/PDF controls and reserves copyright. Free assignment and public directory availability do not by themselves specify an API licence, redistribution grant, or bulk export terms.",
+        "observedUpstreamStatus": "bulk_commercial_redistribution_unresolved",
+        "projectApprovalId": "founder-source-use-2026-12-02"
       }
     },
     {
@@ -330,12 +338,14 @@
         "checkedAt": "2026-12-02T19:03:18.968940+00:00"
       },
       "permissions": {
-        "status": "document_public_distribution_statement_observed",
+        "status": "project_use_approved_by_owner",
         "evidenceUrls": [
           "https://www.tcra.go.tz/tovuti/National_Postcode_Allocation_Plan_2026_1_110964160895632383418247645780320214921783440412507_a5c9a346eb.pdf#page=3"
         ],
         "quote": "Public - Information approved for public access or distribution.",
-        "notes": "This classification applies to the plan document. Do not expand it into a grant for an entire live directory or commercial derived database."
+        "notes": "This classification applies to the plan document. Do not expand it into a grant for an entire live directory or commercial derived database.",
+        "observedUpstreamStatus": "document_public_distribution_statement_observed",
+        "projectApprovalId": "founder-source-use-2026-12-02"
       },
       "supersedesForCurrentRules": "June 2024 allocation plan previously cited by the legacy importer; keep old source facts/version intact."
     },
@@ -371,8 +381,17 @@
     "certifiedBoundariesClaimAllowed": false,
     "reasons": [
       "The pinned 2022 archive is inspected; current administrative amendments and discrepancies with the application reference still require reconciliation.",
-      "No source-scoped permission evidence yet clears product redistribution for the combined dataset.",
       "Legacy postal paths, statistical codes, stable application IDs and legal geography need reviewed crosswalks."
-    ]
+    ],
+    "projectUseApproved": true,
+    "projectApprovalId": "founder-source-use-2026-12-02",
+    "bulkPublicationStatus": "awaiting_data_reconciliation"
+  },
+  "projectApproval": {
+    "id": "founder-source-use-2026-12-02",
+    "record": "data/tanzania/source-use-approval-2026-12-02.json",
+    "status": "approved",
+    "recordedOn": "2026-12-02",
+    "evidenceType": "direct_founder_confirmation"
   }
 }
