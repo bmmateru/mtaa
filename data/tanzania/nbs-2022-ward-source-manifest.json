@@ -180,10 +180,13 @@
     "mainlandWards": 3956
   },
   "sourceRights": {
-    "status": "unresolved_for_public_redistribution",
+    "status": "project_use_approved_by_owner",
+    "projectUseApproved": true,
+    "approvalId": "founder-source-use-2026-12-02",
+    "approvalRecord": "data/tanzania/source-use-approval-2026-12-02.json",
     "authorityRegistry": "data/tanzania/tanzania-authority-source-registry.json",
     "evidenceGuide": "docs/geography/AUTHORITATIVE_SOURCES.md",
-    "note": "Public acquisition and archive inspection do not grant redistribution or certify legal boundaries. No terms-gated data agreement is accepted by this offline importer."
+    "note": "The founder approved continuing the open-source work on 2026-12-02. Source attribution and observed upstream terms remain recorded. Staging and canonical assignment are separate data-review states; this metadata does not certify boundaries or assign application identifiers."
   },
   "formatSpecification": "https://www.esri.com/library/whitepapers/pdfs/shapefile.pdf"
 }

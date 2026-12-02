@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "founder-source-use-2026-12-02",
+  "recordedOn": "2026-12-02",
+  "decision": {
+    "status": "approved",
+    "authority": "repository_owner",
+    "evidenceType": "direct_founder_confirmation",
+    "statement": "It’s approved and it’s open source",
+    "scope": "Proceed with the open-source Mtaa source-reconciliation, release and shared-application integration work."
+  },
+  "sourceIds": [
+    "mtaa-legacy-v1",
+    "nbs-2022-ward-shapefiles",
+    "nbs-2022-geography-metadata",
+    "nbs-ocgs-2022-administrative-reports",
+    "tcra-postcode-directory",
+    "tcra-postcode-plan-2026"
+  ],
+  "softwareLicense": {
+    "identifier": "MIT",
+    "path": "LICENSE",
+    "sha256": "ef953fee5fea04c284e65813d1edde71adf7c34b3c98736bcf1ffdcf60d6c8c0",
+    "existingCopyrightAndAttributionRetained": true
+  },
+  "sourceUse": {
+    "projectUseApproved": true,
+    "approvalBasis": "Founder confirmation supplied after the source-use question.",
+    "sourceAttributionRetained": true,
+    "sourceSpecificSpdxIdentifier": null,
+    "externalAgreementIdentifier": null,
+    "notes": "This record documents the owner’s approval and open-source statement. It does not invent an external agreement number or replace the individually recorded upstream source terms."
+  },
+  "dataReview": {
+    "existingIdentifierAssignmentsApprovedByThisRecord": false,
+    "sourceConflictResolutionApprovedByThisRecord": false,
+    "currentBoundaryCertificationClaimApprovedByThisRecord": false,
+    "notes": "Continue reconciliation and application integration. Preserve source conflicts, existing IDs and data-version evidence; a software approval is not a data-quality review."
+  }
+}
