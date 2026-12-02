@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "contract": "mtaa-nbs-ward-source-v1",
+  "source": {
+    "namespace": "nbs-2022-ward-shapefiles",
+    "version": "2022PHC-public-archive-inspected-2026-12-02",
+    "url": "https://www.nbs.go.tz/uploads/statistics/documents/en-1714652282-TANZANIA_2022PHC_WARD_SHAPEFILES.zip",
+    "archiveSha256": "a81eecf5021d1904d2d57a3c5ea40b8c3f538cd5b227e8d68a302653a6d1466e",
+    "archiveBytes": 10419963,
+    "coverageDate": "2022 census geography; not a claim of current legal boundaries"
+  },
+  "layerStem": "TANZANIA_2022PHC_WARDS_SHAPEFILES",
+  "members": [
+    {
+      "name": "TANZANIA_2022PHC_WARDS_SHAPEFILES.cpg",
+      "bytes": 5
+    },
+    {
+      "name": "TANZANIA_2022PHC_WARDS_SHAPEFILES.dbf",
+      "bytes": 2945810
+    },
+    {
+      "name": "TANZANIA_2022PHC_WARDS_SHAPEFILES.prj",
+      "bytes": 354
+    },
+    {
+      "name": "TANZANIA_2022PHC_WARDS_SHAPEFILES.sbn",
+      "bytes": 46092
+    },
+    {
+      "name": "TANZANIA_2022PHC_WARDS_SHAPEFILES.sbx",
+      "bytes": 3564
+    },
+    {
+      "name": "TANZANIA_2022PHC_WARDS_SHAPEFILES.shp",
+      "bytes": 18035048
+    },
+    {
+      "name": "TANZANIA_2022PHC_WARDS_SHAPEFILES.shp.xml",
+      "bytes": 11997
+    },
+    {
+      "name": "TANZANIA_2022PHC_WARDS_SHAPEFILES.shx",
+      "bytes": 34852
+    }
+  ],
+  "dbfSchema": [
+    {
+      "name": "OBJECTID_1",
+      "type": "N",
+      "length": 10,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "OBJECTID",
+      "type": "N",
+      "length": 10,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "reg_code",
+      "type": "C",
+      "length": 50,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "reg_name",
+      "type": "C",
+      "length": 50,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "dist_code",
+      "type": "C",
+      "length": 50,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "dist_name",
+      "type": "C",
+      "length": 50,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "counc_code",
+      "type": "C",
+      "length": 50,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "counc_name",
+      "type": "C",
+      "length": 50,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "const_code",
+      "type": "C",
+      "length": 50,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "const_name",
+      "type": "C",
+      "length": 50,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "div_code",
+      "type": "C",
+      "length": 50,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "div_name",
+      "type": "C",
+      "length": 50,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "ward_code",
+      "type": "C",
+      "length": 50,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "ward_name",
+      "type": "C",
+      "length": 50,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "Shape_Leng",
+      "type": "F",
+      "length": 19,
+      "decimalPlaces": 11
+    },
+    {
+      "name": "Shape_Le_1",
+      "type": "F",
+      "length": 19,
+      "decimalPlaces": 11
+    },
+    {
+      "name": "Shape_Area",
+      "type": "F",
+      "length": 19,
+      "decimalPlaces": 11
+    }
+  ],
+  "codeWidths": {
+    "reg_code": 2,
+    "dist_code": 2,
+    "counc_code": 2,
+    "const_code": 1,
+    "div_code": 1,
+    "ward_code": 3
+  },
+  "zanzibarRegionCodes": [
+    "51",
+    "52",
+    "53",
+    "54",
+    "55"
+  ],
+  "geometry": {
+    "shapeType": 5,
+    "epsg": 3395,
+    "unit": "metre",
+    "wkt": "PROJCS[\"WGS_1984_World_Mercator\",GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Mercator\"],PARAMETER[\"False_Easting\",0.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",0.0],PARAMETER[\"Standard_Parallel_1\",0.0],UNIT[\"Meter\",1.0]]"
+  },
+  "expected": {
+    "features": 4344,
+    "regions": 31,
+    "districts": 150,
+    "councils": 195,
+    "wardKeysWithoutDivision": 4339,
+    "wardKeysWithDivision": 4344,
+    "shehia": 388,
+    "mainlandWards": 3956
+  },
+  "sourceRights": {
+    "status": "unresolved_for_public_redistribution",
+    "authorityRegistry": "data/tanzania/tanzania-authority-source-registry.json",
+    "evidenceGuide": "docs/geography/AUTHORITATIVE_SOURCES.md",
+    "note": "Public acquisition and archive inspection do not grant redistribution or certify legal boundaries. No terms-gated data agreement is accepted by this offline importer."
+  },
+  "formatSpecification": "https://www.esri.com/library/whitepapers/pdfs/shapefile.pdf"
+}

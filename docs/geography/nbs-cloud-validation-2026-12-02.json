@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-12-02",
+  "scope": "Offline NBS 2022 statistical ward archive staging. Structural/source-provenance verification only; no topology, survey, legal-boundary or application-activation certification.",
+  "baseCommit": "d46d9a0c9f685b0e5cf23fbd0d9ceca63295980f",
+  "sourceHashes": {
+    "scripts/geography/import_nbs_wards.py": "4281953031e7221a0f75ac09c678c5cc709acdedd36455fb023bcc9c91d27de6",
+    "scripts/geography/test_import_nbs_wards.py": "bbc3704b06a9197e1c32de16b4fcebbe14916f3c75df759eb5f694312e89c483",
+    "data/tanzania/nbs-2022-ward-source-manifest.json": "ae5df254d9c2c96e0ab8be8bb2c43c48612b7e201fd52f5bad7cb0c511397d8e",
+    "docs/geography/NBS_WARD_STAGING.md": "605bb9b91afacd2af4daaed9cabb2e95778ef00b9852c6bd9a4a2c9bdd81eb28",
+    "README.md": "2ee4a5c3d774b77d3fdea635f35d987cb7168aa133646ba5a7dd5d2d7d2bc6fd",
+    ".gitignore": "79b6f8054f8ef5e9e78c18174bf57caf29b11410166b9268d6923e87520eb88f"
+  },
+  "validationHarnessSha256": "25c640725690b7f61a30c5cda3116a3ec64d1cded447d5abfa0709cedde8e11d",
+  "inputBundleSha256": "59aaea512ecf927f64e81f3bc2c718139578464a13f7f74c218345b3e6c8226c",
+  "allInputsVerifiedBeforeAndAfter": true,
+  "verifiedInputFileCount": 20,
+  "localFrozenDeltaUnchanged": true,
+  "environment": {
+    "provider": "Vercel Sandbox",
+    "sessionId": "sbx_E6Bwgm13qOF9i6jIlTsrU4Zrs2Uu",
+    "image": "vercel/sandbox/python@sha256:726b9b750543bdd46d9035b212a8c141442b6689ba86e9df03b7b87c6e0b9bf2",
+    "pythonVersion": "3.14.10",
+    "vcpus": 1,
+    "memoryMiB": 2048,
+    "persistent": false,
+    "timeoutMs": 900000,
+    "networkHosts": [
+      "www.nbs.go.tz"
+    ],
+    "packagesInstalled": [],
+    "exposedPorts": [],
+    "credentialsSupplied": false,
+    "status": "stopped",
+    "stopReason": "requested",
+    "startedAt": "2026-12-02T19:34:47.375Z",
+    "stoppedAt": "2026-12-02T19:37:39.413Z",
+    "sessionDurationMs": 172038,
+    "activeCpuDurationMs": 5191,
+    "ingressBytes": 10635599,
+    "egressBytes": 89615
+  },
+  "acquisition": {
+    "url": "https://www.nbs.go.tz/uploads/statistics/documents/en-1714652282-TANZANIA_2022PHC_WARD_SHAPEFILES.zip",
+    "checkedAt": "2026-12-02T19:35:27.283936+00:00",
+    "maxBytes": 83886080,
+    "termsAccepted": false,
+    "status": 200,
+    "finalUrl": "https://www.nbs.go.tz/uploads/statistics/documents/en-1714652282-TANZANIA_2022PHC_WARD_SHAPEFILES.zip",
+    "contentType": "application/zip",
+    "lastModified": "Sun, 19 Apr 2026 08:13:16 GMT",
+    "bytes": 10419963,
+    "sha256": "a81eecf5021d1904d2d57a3c5ea40b8c3f538cd5b227e8d68a302653a6d1466e",
+    "verified": true,
+    "commandId": "cmd_861a65ffbdcc40e1ac08e6b74d21",
+    "attempts": 1,
+    "rawArchiveCommitted": false
+  },
+  "syntheticTests": {
+    "runner": "Python unittest discovery for scripts/geography/test_*.py with TextTestRunner verbosity=2",
+    "commandId": "cmd_92e3c721622546c387e8d383e02a",
+    "exitCode": 0,
+    "pythonVersion": "3.14.10",
+    "testsRun": 75,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "successful": true,
+    "seconds": 0.289,
+    "allSourceHashesVerified": true
+  },
+  "actualArchive": {
+    "command": [
+      "python3",
+      "validation/check_actual_archive.py",
+      "--project",
+      "<isolated-tooling-checkout>",
+      "--archive",
+      "<pinned-external-archive>",
+      "--work",
+      "<external-validation-directory>"
+    ],
+    "commandId": "cmd_1dbdb2168a364df7b971c44de279",
+    "exitCode": 0,
+    "durationMs": 2362,
+    "stagingRuns": 2,
+    "stagingCommand": [
+      "python3",
+      "scripts/geography/import_nbs_wards.py",
+      "--archive",
+      "<pinned-external-archive>",
+      "--output",
+      "<new-external-output-directory>"
+    ],
+    "status": "passed",
+    "sourceArchiveSha256": "a81eecf5021d1904d2d57a3c5ea40b8c3f538cd5b227e8d68a302653a6d1466e",
+    "sourceArchiveBytes": 10419963,
+    "twoRunsIdentical": true,
+    "outputSha256": {
+      "audit.json": "0d0d64cd77744f07c45e934d8d614779f70abce467296637a7dbcd86a2e5d625",
+      "manifest.json": "90bd6043a4739e47a4fe96f8147746bbd84e588ec1b4547bf4a705fccd3883ae",
+      "quarantine.ndjson": "01b7c2324e076bc1498438e3bd20f7db4b7a67b3318ddbd3fe376a38c607c523",
+      "scope-code-issues.json": "db7e8687438a420ce3e500e97ac21df85fd26862b71605ee180f353952a06a16",
+      "staged.ndjson": "be55ab210306e93ed2a5fcd6cb3ca6684eae11a5564a2feb0cd118ff226b7830"
+    },
+    "audit": {
+      "ambiguousParentScopes": {
+        "constituency": 0,
+        "council": 0,
+        "district": 0,
+        "division": 3,
+        "region": 0
+      },
+      "divisionCodeCollisionsWithoutConstituency": 41,
+      "existingIdentifiersAssigned": 0,
+      "fullSourceIdentityCount": 4344,
+      "objectIdDistinctCounts": {
+        "OBJECTID": 4341,
+        "OBJECTID_1": 4344
+      },
+      "observed": {
+        "councils": 195,
+        "districts": 150,
+        "features": 4344,
+        "mainlandWards": 3956,
+        "regions": 31,
+        "shehia": 388,
+        "wardKeysWithDivision": 4344,
+        "wardKeysWithoutDivision": 4339
+      },
+      "quarantineReasons": {
+        "division_scope_has_multiple_names": 29
+      },
+      "quarantinedFeatures": 29,
+      "stagedFeatures": 4315,
+      "topologicalValidityChecked": false,
+      "wardCodeCollisionsWithoutDivision": 5
+    },
+    "independentlyCheckedFeatures": 4344,
+    "fullSixComponentIdentities": 4344,
+    "allAttributesPreserved": true,
+    "allDbfAndGeometryReferencesVerified": true,
+    "actualDbfVersion": 3,
+    "polygonPartCount": 4721,
+    "polygonPointCount": 1111886,
+    "fullDivisionContexts": 715,
+    "shortenedDivisionContexts": 616,
+    "fullDivisionNameConflicts": 3,
+    "shortenedDivisionNameConflicts": 29,
+    "topologicalValidityChecked": false,
+    "legalBoundaryCertification": false,
+    "outputBytes": {
+      "audit.json": 612,
+      "manifest.json": 3130,
+      "quarantine.ndjson": 53808,
+      "scope-code-issues.json": 6686,
+      "staged.ndjson": 7819068
+    }
+  },
+  "sourceFindings": {
+    "divisionContextCodeOrder": [
+      "reg_code",
+      "dist_code",
+      "counc_code",
+      "const_code",
+      "div_code"
+    ],
+    "divisionNameConflicts": [
+      {
+        "codes": [
+          "09",
+          "01",
+          "11",
+          "1",
+          "2"
+        ],
+        "names": [
+          "Kitaya",
+          "Ziwani"
+        ],
+        "affectedFeatures": 10,
+        "sourceRows": [
+          1380,
+          1381,
+          1382,
+          1383,
+          1384,
+          1385,
+          1386,
+          1387,
+          1388,
+          1389
+        ]
+      },
+      {
+        "codes": [
+          "09",
+          "02",
+          "22",
+          "2",
+          "1"
+        ],
+        "names": [
+          "Newala",
+          "Newala Mjini"
+        ],
+        "affectedFeatures": 11,
+        "sourceRows": [
+          1458,
+          1459,
+          1460,
+          1461,
+          1462,
+          1463,
+          1464,
+          1465,
+          1466,
+          1467,
+          1468
+        ]
+      },
+      {
+        "codes": [
+          "16",
+          "05",
+          "11",
+          "1",
+          "1"
+        ],
+        "names": [
+          "Manyovu",
+          "Muyama"
+        ],
+        "affectedFeatures": 8,
+        "sourceRows": [
+          2574,
+          2575,
+          2576,
+          2577,
+          2578,
+          2579,
+          2580,
+          2581
+        ]
+      }
+    ],
+    "disposition": "All 29 affected source features are preserved in quarantine; no name or existing ID is selected automatically."
+  },
+  "publication": {
+    "rawArchiveIncluded": false,
+    "rawAttributeTableIncluded": false,
+    "generatedNdjsonIncluded": false,
+    "verticesIncluded": false,
+    "existingIdentifiersAssigned": 0,
+    "activationAllowed": false,
+    "sourceRedistributionPermissionGrantedByThisReceipt": false
+  },
+  "sourceHashesScope": "Selected cloud-uploaded inputs; includes unchanged .gitignore and is not the complete changed-file list.",
+  "localFrozenDeltaHashes": {
+    "README.md": "2ee4a5c3d774b77d3fdea635f35d987cb7168aa133646ba5a7dd5d2d7d2bc6fd",
+    "docs/geography/AUTHORITATIVE_SOURCES.md": "12f83b924fad0b02a48f43da6be45580b17affcbe17e8fa57b8301dda3200c67",
+    "scripts/geography/import_nbs_wards.py": "4281953031e7221a0f75ac09c678c5cc709acdedd36455fb023bcc9c91d27de6",
+    "scripts/geography/test_import_nbs_wards.py": "bbc3704b06a9197e1c32de16b4fcebbe14916f3c75df759eb5f694312e89c483",
+    "data/tanzania/nbs-2022-ward-source-manifest.json": "ae5df254d9c2c96e0ab8be8bb2c43c48612b7e201fd52f5bad7cb0c511397d8e",
+    "docs/geography/NBS_WARD_STAGING.md": "605bb9b91afacd2af4daaed9cabb2e95778ef00b9852c6bd9a4a2c9bdd81eb28"
+  },
+  "localDocumentationNotCloudUploaded": [
+    "docs/geography/AUTHORITATIVE_SOURCES.md"
+  ],
+  "localDocumentationReview": "AUTHORITATIVE_SOURCES.md was reviewed against the previous guide and its exact frozen hash was verified locally after cloud validation; it was not uploaded or executed in the cloud."
+}

@@ -61,7 +61,11 @@ They must not be collapsed by a join that omits division scope.
 
 ## Confirmed Zanzibar reference defect
 
-The current application reference has 391 shehia. Three records under Mjini
+The immutable raw `2022-PHC-derived-v0.1` application snapshot has 391 shehia.
+Active API releases can apply a versioned retirement overlay while retaining
+that raw file and its checksum; consumers must use the active release's coverage
+and retirement contract rather than treating every raw row as selectable.
+Three records under Mjini
 Municipal Council are council-summary names: `Mjini`, `Magharibi A`, and
 `Magharibi B`. In official Volume 1C, Table 3.0 on printed page 25 (PDF page 38)
 contains the council totals; Table 3.1 immediately below starts the actual list
@@ -88,10 +92,11 @@ statement applies to the plan; it does not establish permission to redistribute
 the entire live directory or a commercial combined database. Maintain separate
 source-specific permission records and acquisition hashes.
 
-## Executable next step
+## Acquire the source and run the staging adapter
 
-The next data step is a **new NBS staging adapter**, not replacement of existing
-`tz2022` or UUID identifiers. Reacquire the publicly linked ZIP in a temporary
+The [offline NBS staging adapter](NBS_WARD_STAGING.md) now validates and stages
+this source while preserving existing `tz2022` and UUID identifiers. Reacquire
+the publicly linked ZIP in a temporary
 working directory, with an 80 MiB limit and no automatic redirects, then check the
 hash above. For example:
 
@@ -109,11 +114,14 @@ print('Pinned NBS archive verified; staging and source-reuse review remain separ
 PY
 ```
 
-The adapter should emit source-versioned records containing all six code and name
-components, an immutable row provenance key, the full parent chain and a separate
-geometry reference. Reject changed hashes, missing parents, duplicate composite
-keys or malformed geometry. Keep every possible crosswalk as a review candidate;
-even a unique normalized name is insufficient to assign an application ID.
+Run `scripts/geography/import_nbs_wards.py` against that local archive using the
+command in [NBS_WARD_STAGING.md](NBS_WARD_STAGING.md). It emits source-versioned
+records containing all six code/name components, immutable feature provenance
+and a separate projected geometry reference. It rejects changed hashes,
+unexpected schemas/counts, duplicate full source identities and malformed
+geometry, and quarantines parent-name ambiguities. Every future crosswalk remains
+a review candidate; even a unique normalized name is insufficient to assign an
+application ID.
 
 Reconcile the 2022 reference and the inspected archive before claiming complete
 national coverage: their counts differ, and release dates, administrative changes,
