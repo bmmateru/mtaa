@@ -1,0 +1,105 @@
+{
+  "scopedWardCodeCollisions": [
+    {
+      "scope": {
+        "reg_code": "09",
+        "dist_code": "02",
+        "counc_code": "22",
+        "ward_code": "071"
+      },
+      "records": [
+        {
+          "div_code": "1",
+          "const_code": "2",
+          "ward_name": "Mnekachi"
+        },
+        {
+          "div_code": "2",
+          "const_code": "2",
+          "ward_name": "Mcholi II"
+        }
+      ]
+    },
+    {
+      "scope": {
+        "reg_code": "52",
+        "dist_code": "02",
+        "counc_code": "11",
+        "ward_code": "201"
+      },
+      "records": [
+        {
+          "div_code": "2",
+          "const_code": "1",
+          "ward_name": "Muungoni"
+        },
+        {
+          "div_code": "1",
+          "const_code": "2",
+          "ward_name": "Tasani"
+        }
+      ]
+    },
+    {
+      "scope": {
+        "reg_code": "53",
+        "dist_code": "02",
+        "counc_code": "13",
+        "ward_code": "233"
+      },
+      "records": [
+        {
+          "div_code": "1",
+          "const_code": "3",
+          "ward_name": "Muwembemchomeke"
+        },
+        {
+          "div_code": "2",
+          "const_code": "3",
+          "ward_name": "Masingini"
+        }
+      ]
+    },
+    {
+      "scope": {
+        "reg_code": "17",
+        "dist_code": "03",
+        "counc_code": "11",
+        "ward_code": "031"
+      },
+      "records": [
+        {
+          "div_code": "1",
+          "const_code": "1",
+          "ward_name": "Pandagichiza"
+        },
+        {
+          "div_code": "2",
+          "const_code": "1",
+          "ward_name": "Ilola"
+        }
+      ]
+    },
+    {
+      "scope": {
+        "reg_code": "17",
+        "dist_code": "03",
+        "counc_code": "11",
+        "ward_code": "211"
+      },
+      "records": [
+        {
+          "div_code": "1",
+          "const_code": "1",
+          "ward_name": "Mwenge"
+        },
+        {
+          "div_code": "3",
+          "const_code": "1",
+          "ward_name": "Masengwa"
+        }
+      ]
+    }
+  ],
+  "uniqueWithDivision": 4344
+}

@@ -1,0 +1,378 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-12-02",
+  "purpose": "Authoritative-source discovery and review-only reconciliation. This registry does not authorize publication, certify boundaries, or assign existing application IDs.",
+  "sources": [
+    {
+      "id": "nbs-2022-ward-shapefiles",
+      "authority": "National Bureau of Statistics, Tanzania",
+      "landingUrl": "https://www.nbs.go.tz/statistics/topic/gis",
+      "assetUrl": "https://www.nbs.go.tz/uploads/statistics/documents/en-1714652282-TANZANIA_2022PHC_WARD_SHAPEFILES.zip",
+      "format": "zip/esri-shapefile",
+      "releaseLabel": "2022 PHC ward boundaries; listed 2024-04-12",
+      "referenceDate": "2022",
+      "publishedDate": "2024-04-12",
+      "coverage": {
+        "claimed": "Tanzania administrative ward/shehia geography",
+        "inspectedFeatureCount": 4344,
+        "inspectedRegionCount": 31,
+        "inspectedCouncilCount": 195,
+        "inspectedShehiaCount": 388,
+        "current2026CompletenessVerified": false,
+        "inspectedDistrictCount": 150,
+        "inspectedMainlandWardCount": 3956
+      },
+      "identifiers": {
+        "officialFieldNamesVerified": true,
+        "notes": "Five collisions remain without division scope. The observed five-part key is unique within this pinned archive, not a promised stable identifier across releases. Neither OBJECTID nor ward_code alone is a canonical ID. Do not substitute postal prefixes or Makazi tz2022 IDs.",
+        "codeFields": [
+          "reg_code",
+          "dist_code",
+          "counc_code",
+          "const_code",
+          "div_code",
+          "ward_code"
+        ],
+        "nameFields": [
+          "reg_name",
+          "dist_name",
+          "counc_name",
+          "const_name",
+          "div_name",
+          "ward_name"
+        ],
+        "codeFieldType": "DBF character; preserve leading zeroes",
+        "observedCodeWidths": {
+          "reg_code": [
+            2
+          ],
+          "dist_code": [
+            2
+          ],
+          "counc_code": [
+            2
+          ],
+          "const_code": [
+            1
+          ],
+          "div_code": [
+            1
+          ],
+          "ward_code": [
+            3
+          ]
+        },
+        "scopedUniqueCounts": {
+          "region": 31,
+          "district": 150,
+          "council": 195,
+          "councilWithoutDistrict": 84,
+          "ward": 4339,
+          "wardWithDivision": 4344
+        },
+        "observedUniqueWardKey": [
+          "reg_code",
+          "dist_code",
+          "counc_code",
+          "div_code",
+          "ward_code"
+        ]
+      },
+      "geometry": {
+        "officialSource": true,
+        "crsInspected": true,
+        "catalogLandingPageCrsClaim": "GCS Arc 1960",
+        "certifiedLegalBoundaries": false,
+        "notes": "Actual .prj names World Mercator; embedded .shp.xml explicitly identifies EPSG:3395. The landing page Arc 1960 text does not describe these bytes. Header/record inspection confirms polygon records and complete file lengths; no topological, survey or legal certification was performed.",
+        "observedCrs": "WGS_1984_World_Mercator",
+        "observedEpsg": 3395,
+        "unit": "metre",
+        "geometryType": "Polygon",
+        "geometryRecordCount": 4344,
+        "topologicalValidityChecked": false
+      },
+      "acquisition": {
+        "status": "public_archive_acquired_and_inspected_without_terms_gate",
+        "sha256": "a81eecf5021d1904d2d57a3c5ea40b8c3f538cd5b227e8d68a302653a6d1466e",
+        "bytes": 10419963,
+        "termsAccepted": false,
+        "httpStatus": 200,
+        "contentType": "application/zip",
+        "checkedAt": "2026-12-02T19:02:44.232958+00:00",
+        "httpLastModified": "Sun, 19 Apr 2026 08:13:16 GMT",
+        "maxDownloadBytes": 83886080,
+        "maxExpandedBytes": 314572800,
+        "archiveComponentCount": 8,
+        "expandedBytes": 21077722,
+        "evidenceFile": "nbs-2022-ward-archive-inspection.json",
+        "retention": "Raw data inspected in a nonpersistent sandbox; no archive or raw attribute rows committed. Reacquire from the official URL and verify the pinned hash for future work."
+      },
+      "permissions": {
+        "status": "not_cleared_for_product_redistribution",
+        "evidenceUrls": [
+          "https://www.nbs.go.tz/pages/copyright-statement",
+          "https://microdata.nbs.go.tz/index.php/catalog/49/get-microdata"
+        ],
+        "notes": "NBS website copyright is reserved; related TNADA retrieval terms require written agreement for redistribution/sale and limit use to statistical/scientific research. Applicability to the separate public GIS ZIP needs clarification; no permission is inferred."
+      }
+    },
+    {
+      "id": "nbs-2022-geography-metadata",
+      "authority": "National Bureau of Statistics, Tanzania",
+      "landingUrl": "https://microdata.nbs.go.tz/index.php/catalog/49/study-description",
+      "assetUrl": "https://microdata.nbs.go.tz/index.php/metadata/export/49/json",
+      "format": "json-metadata",
+      "releaseLabel": "TZA-NBS-PHC-2020-ShapeFilesv01; v0.1",
+      "referenceDate": "2022-05-30",
+      "publishedDate": "2024-07-30",
+      "metadataUpdatedDate": "2024-09-19",
+      "coverage": {
+        "claimed": "National",
+        "collectionFrom": "2020-01-14",
+        "collectionTo": "2022-05-30",
+        "publicLevels": [
+          "region",
+          "district",
+          "ward_or_shehia"
+        ],
+        "requestOnlyLevels": [
+          "village_or_mtaa",
+          "enumeration_area"
+        ]
+      },
+      "identifiers": {
+        "declaredCodeLevels": [
+          "region",
+          "district",
+          "council",
+          "constituency",
+          "division",
+          "ward"
+        ],
+        "officialFieldNamesVerified": false
+      },
+      "acquisition": {
+        "status": "official_public_bytes_acquired_and_hashed",
+        "sha256": "3016e0796d5ec63e65d692bcf3f13729e6204ba7570f10dbce8924a14ec399f0",
+        "bytes": 6579,
+        "termsAccepted": false,
+        "httpStatus": 200,
+        "contentType": "application/json; charset=utf-8",
+        "checkedAt": "2026-12-02T19:03:18.971945+00:00"
+      },
+      "permissions": {
+        "status": "restricted_retrieval_terms_observed",
+        "evidenceUrls": [
+          "https://microdata.nbs.go.tz/index.php/catalog/49/get-microdata"
+        ],
+        "notes": "Metadata indicates a confidentiality declaration and public access through level three; retrieval terms separately restrict redistribution/sale and research purposes. Reading metadata is not acceptance of downstream terms."
+      }
+    },
+    {
+      "id": "nbs-2022-phc-geodatabase",
+      "authority": "National Bureau of Statistics, Tanzania",
+      "landingUrl": "https://microdata.nbs.go.tz/index.php/catalog/49/related-materials",
+      "assetUrl": "https://microdata.nbs.go.tz/index.php/catalog/49/download/317",
+      "format": "zip/arcgis-map-package",
+      "releaseLabel": "TANZANIA_2022_POST_PHC_GEODATABASE.mpkx",
+      "referenceDate": "2022",
+      "publishedDate": "2024",
+      "coverage": {
+        "claimed": "National, per catalog",
+        "inspectedLayers": null
+      },
+      "acquisition": {
+        "status": "metadata_only_do_not_accept_terms_automatically",
+        "declaredSize": "58.01 MB",
+        "sha256": null,
+        "bytes": null,
+        "termsAccepted": false
+      },
+      "permissions": {
+        "status": "written_agreement_needed_for_redistribution_under_observed_retrieval_terms",
+        "evidenceUrls": [
+          "https://microdata.nbs.go.tz/index.php/catalog/49/get-microdata"
+        ],
+        "notes": "Do not route around the retrieval terms through an alternate download URL. Obtain source clarification or appropriate permission before intended product reuse."
+      }
+    },
+    {
+      "id": "nbs-ocgs-2022-administrative-reports",
+      "authority": "National Bureau of Statistics and Office of the Chief Government Statistician, Zanzibar",
+      "landingUrl": "https://www.nbs.go.tz/statistics/subtopic/administrative-reports",
+      "assets": [
+        {
+          "volume": "1A",
+          "coverage": "United Republic of Tanzania",
+          "url": "https://www.nbs.go.tz/uploads/statistics/documents/en-1705484562-Administrative_units_Population_Distribution_Report_Tanzania_volume1a.pdf",
+          "status": "official_link_verified_web_fetch_unavailable"
+        },
+        {
+          "volume": "1C",
+          "coverage": "Zanzibar",
+          "url": "https://www.nbs.go.tz/uploads/statistics/documents/en-1705484561-Administrative_units_Population_Distribution_Report_Tanzania_Zanzibar_volume1c.pdf",
+          "status": "official_pdf_read_acquired_and_hashed",
+          "pages": 54,
+          "sha256": "bccf08bf8a2953b10a1ccb88c0827dcf22918c0e7d07bfb54052ad9f5950e851",
+          "bytes": 3742984
+        }
+      ],
+      "format": "pdf",
+      "releaseLabel": "2022 PHC Administrative Units Population Distribution Report",
+      "referenceDate": "2022-08-23",
+      "publishedDate": "2022-12-17",
+      "coverage": {
+        "claimed": "Region/council/ward or shehia names and population tables",
+        "zanzibarCouncilCountConfirmed": 11,
+        "zanzibarMjiniShehiaRowsConfirmed": 56,
+        "officialCodesInInspectedTables": false,
+        "zanzibarShehiaCountCorroboratedByArchive": 388
+      },
+      "acquisition": {
+        "status": "volume_1c_read_acquired_and_hashed",
+        "sha256": "bccf08bf8a2953b10a1ccb88c0827dcf22918c0e7d07bfb54052ad9f5950e851",
+        "bytes": 3742984,
+        "termsAccepted": false,
+        "checkedAt": "2026-12-02T19:03:18.968421+00:00",
+        "httpStatus": 200
+      },
+      "permissions": {
+        "status": "product_reuse_not_cleared",
+        "evidenceUrls": [
+          "https://www.nbs.go.tz/pages/copyright-statement"
+        ],
+        "notes": "Volume 1C printed page i says maps/land areas are derived from cartographic work for statistical use. Do not treat these maps as cadastral or legally certified boundaries."
+      }
+    },
+    {
+      "id": "tcra-postcode-directory",
+      "authority": "Tanzania Communications Regulatory Authority",
+      "landingUrl": "https://www.tcra.go.tz/services/postcodes",
+      "format": "web-table_with_pdf_csv_controls",
+      "releaseLabel": "Live directory; no explicit dataset version observed",
+      "referenceDate": null,
+      "publishedDate": null,
+      "coverage": {
+        "observedRowCount": 85125,
+        "observedOn": "2026-12-02",
+        "columns": [
+          "Region",
+          "District",
+          "Ward",
+          "Postcode For",
+          "Postcode"
+        ],
+        "uniqueWardCountVerified": false,
+        "zanzibarCoverageVerified": false
+      },
+      "identifiers": {
+        "postcode": "five-character numeric text",
+        "stableDirectoryRowIdVerified": false,
+        "notes": "Many directory rows share one ward postcode; row count is not ward count. Postal district is not automatically a census council."
+      },
+      "acquisition": {
+        "status": "first_page_and_export_controls_verified",
+        "bulkExportUrl": null,
+        "sha256": null,
+        "bytes": null,
+        "termsAccepted": false
+      },
+      "permissions": {
+        "status": "bulk_commercial_redistribution_unresolved",
+        "evidenceUrls": [
+          "https://www.tcra.go.tz/services/postcodes",
+          "https://www.tcra.go.tz/services/featured/anwani-na-postikodi-za-taifa"
+        ],
+        "notes": "The official page offers CSV/PDF controls and reserves copyright. Free assignment and public directory availability do not by themselves specify an API licence, redistribution grant, or bulk export terms."
+      }
+    },
+    {
+      "id": "tcra-postcode-plan-2026",
+      "authority": "Tanzania Communications Regulatory Authority",
+      "landingUrl": "https://www.tcra.go.tz/publications/communication-sector-plans/national-postcode-allocation-plan-2026",
+      "assetUrl": "https://www.tcra.go.tz/tovuti/National_Postcode_Allocation_Plan_2026_1_110964160895632383418247645780320214921783440412507_a5c9a346eb.pdf",
+      "format": "pdf",
+      "releaseLabel": "TCRA/DICT/CRTM/PLA-NPAP/003, version 1.10",
+      "referenceDate": "2026-07",
+      "publishedDate": "2026-07-01",
+      "pages": 36,
+      "coverage": {
+        "claimed": "United Republic of Tanzania postcode allocation structure and category assignments",
+        "isCompleteWardDirectory": false,
+        "includesZanzibarStructure": true,
+        "categories": [
+          "administrative_area",
+          "post_office",
+          "government_office",
+          "landmark",
+          "temporary_activity"
+        ]
+      },
+      "identifiers": {
+        "postcodeDigits": 5,
+        "postalScopeDistinctFromAdministrative": true,
+        "zanzibarAssignedRegionBlocks": {
+          "Mjini Magharibi": "71000",
+          "Kusini Unguja": "72000",
+          "Kaskazini Unguja": "73000",
+          "Kusini Pemba": "74000",
+          "Kaskazini Pemba": "75000"
+        },
+        "notes": "These are allocation blocks, not ward assignments. Dar is a postal zone with administrative districts treated as postal regions. Not every valid five-digit code denotes a ward."
+      },
+      "acquisition": {
+        "status": "official_public_bytes_acquired_and_hashed",
+        "sha256": "ea99e46bda044cea4629f085497727837e3c946d188e7f84976cc40bbb540ef0",
+        "bytes": 1006388,
+        "termsAccepted": false,
+        "httpStatus": 200,
+        "contentType": "application/pdf",
+        "checkedAt": "2026-12-02T19:03:18.968940+00:00"
+      },
+      "permissions": {
+        "status": "document_public_distribution_statement_observed",
+        "evidenceUrls": [
+          "https://www.tcra.go.tz/tovuti/National_Postcode_Allocation_Plan_2026_1_110964160895632383418247645780320214921783440412507_a5c9a346eb.pdf#page=3"
+        ],
+        "quote": "Public - Information approved for public access or distribution.",
+        "notes": "This classification applies to the plan document. Do not expand it into a grant for an entire live directory or commercial derived database."
+      },
+      "supersedesForCurrentRules": "June 2024 allocation plan previously cited by the legacy importer; keep old source facts/version intact."
+    },
+    {
+      "id": "zanzibar-local-government-structure",
+      "authority": "President’s Office, Regional Administration and Local Government, Zanzibar",
+      "landingUrl": "https://tamisemim.go.tz/kuhusu-sisi-zaidi",
+      "format": "official-web-page",
+      "releaseLabel": "About the ministry; no effective date stated",
+      "referenceDate": null,
+      "publishedDate": null,
+      "coverage": {
+        "statedShehia": 388,
+        "statedUngujaShehia": 259,
+        "statedPembaShehia": 129,
+        "statedLocalGovernmentAuthorities": 11
+      },
+      "acquisition": {
+        "status": "official_page_read",
+        "sha256": null,
+        "bytes": null,
+        "termsAccepted": false
+      },
+      "permissions": {
+        "status": "not_a_bulk_data_licence",
+        "notes": "Corroborating jurisdiction counts only; not a complete geometry or identifier release."
+      }
+    }
+  ],
+  "publicationGates": {
+    "bulkDataPublicationAllowed": false,
+    "canonicalAssignmentsAllowed": false,
+    "certifiedBoundariesClaimAllowed": false,
+    "reasons": [
+      "The pinned 2022 archive is inspected; current administrative amendments and discrepancies with the application reference still require reconciliation.",
+      "No source-scoped permission evidence yet clears product redistribution for the combined dataset.",
+      "Legacy postal paths, statistical codes, stable application IDs and legal geography need reviewed crosswalks."
+    ]
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "normalization": "unicode-nfkc-casefold-collapse-whitespace-v1",
+  "source": {
+    "namespace": "mtaa-legacy-v1",
+    "repository": "https://github.com/bmmateru/mtaa",
+    "commit": "dbaa4b932be2573fc14817e2f9086cb5e9ee3a08",
+    "upstreamRepository": "https://github.com/HackEAC/tanzania-locations-db",
+    "upstreamComparisonCommit": "6bc2e1fdda43059efb86b7abb172dc09b8ecb675",
+    "readme": "https://github.com/bmmateru/mtaa/blob/dbaa4b932be2573fc14817e2f9086cb5e9ee3a08/README.md"
+  },
+  "coverage": {
+    "legacyRegionCount": 26,
+    "legacyRows": 68571,
+    "referenceNationalRegionCount": 31,
+    "omissions": [
+      "The five Zanzibar regions are absent from this legacy source"
+    ],
+    "hasCoordinates": false,
+    "hasCertifiedBoundaries": false,
+    "currentAdministrativeCompleteness": false,
+    "nationalReference": "https://www.nbs.go.tz/uploads/statistics/documents/en-1701704402-Administrative_units_Population_Distribution_Report_Tanzania_volume1a.pdf"
+  },
+  "recordSemantics": {
+    "kind": "legacy_postal_path",
+    "regionName": "Source region label, not an authoritative administrative ID",
+    "regionPostalPrefix": "Source postal grouping, retained as text",
+    "postalDistrictName": "Postal district label; never inferred to be a census council",
+    "districtPostalPrefix": "Source postal prefix, two digits in Dar es Salaam and three elsewhere",
+    "wardName": "Unverified source ward name",
+    "wardPostcode": "Five-digit source postcode, never numerically converted or fuzzily corrected",
+    "streetOrVillageName": "Source STREET field; legal village/mtaa entity type not provided",
+    "placeOrHamletName": "Source PLACES field; legal hamlet/place entity type not provided",
+    "administrativeCrosswalk": "None; a reviewed crosswalk is required before any canonical assignment"
+  },
+  "licenses": {
+    "mtaaSoftware": {
+      "declared": "MIT",
+      "url": "https://github.com/bmmateru/mtaa/blob/dbaa4b932be2573fc14817e2f9086cb5e9ee3a08/LICENSE",
+      "sha256": "ef953fee5fea04c284e65813d1edde71adf7c34b3c98736bcf1ffdcf60d6c8c0",
+      "copyright": "2021 Jordan Kalebu"
+    },
+    "upstreamRepository": {
+      "declared": "GPL-3.0",
+      "url": "https://github.com/HackEAC/tanzania-locations-db/blob/6bc2e1fdda43059efb86b7abb172dc09b8ecb675/LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    "authoritativePostalData": {
+      "reuseStatus": "unresolved",
+      "note": "A repository software license does not establish TCRA authorization to redistribute an authoritative national address database. No definitive bulk-data reuse grant was established by this audit.",
+      "officialSearch": "https://www.tcra.go.tz/services/postcodes",
+      "officialPublication": "https://www.tcra.go.tz/services/publication-of-postcode-list",
+      "allocationPlan": "https://www.address.tcra.go.tz/download/sw-1719951113-National%20Postcode%20Allocation%20Plan%2C%20June%202024.pdf"
+    }
+  },
+  "postalPrefixExceptions": [
+    {
+      "regionName": "DAR-ES-SALAAM",
+      "regionPostalPrefix": "11",
+      "districtPostalPrefixes": [
+        "11",
+        "12",
+        "14",
+        "15",
+        "16",
+        "17"
+      ],
+      "basis": "Pinned source convention; the TCRA 2024 allocation plan distinguishes Dar postal regions from administrative regions."
+    }
+  ],
+  "knownQuarantine": [
+    {
+      "path": "locations/arusha.csv",
+      "sourceLine": 82,
+      "recordSha256": "8acac78acbee61947ab6a71152f0d46375598be57779bcd20a69f6121f2ad7bb",
+      "reason": "upstream_ward_name_discrepancy",
+      "comparisonUrl": "https://github.com/HackEAC/tanzania-locations-db/blob/6bc2e1fdda43059efb86b7abb172dc09b8ecb675/location-files/arusha.csv#L82",
+      "note": "Source ward differs from upstream at the same postcode and locality; preserve both for review, do not auto-correct."
+    },
+    {
+      "path": "locations/arusha.csv",
+      "sourceLine": 83,
+      "recordSha256": "73d61d9884018faa6bd4460f793f97eff1a135e2bf77da8d31b1924c49f2a681",
+      "reason": "upstream_ward_name_discrepancy",
+      "comparisonUrl": "https://github.com/HackEAC/tanzania-locations-db/blob/6bc2e1fdda43059efb86b7abb172dc09b8ecb675/location-files/arusha.csv#L83",
+      "note": "Source ward differs from upstream at the same postcode and locality; preserve both for review, do not auto-correct."
+    },
+    {
+      "path": "locations/arusha.csv",
+      "sourceLine": 84,
+      "recordSha256": "5ccf68dcffb486d684bc99f692e9c2d91403a13567fd910ebda5d8948c5e52b0",
+      "reason": "upstream_ward_name_discrepancy",
+      "comparisonUrl": "https://github.com/HackEAC/tanzania-locations-db/blob/6bc2e1fdda43059efb86b7abb172dc09b8ecb675/location-files/arusha.csv#L84",
+      "note": "Source ward differs from upstream at the same postcode and locality; preserve both for review, do not auto-correct."
+    },
+    {
+      "path": "locations/arusha.csv",
+      "sourceLine": 85,
+      "recordSha256": "d80d3995cba3530d9208fd3074908c7f089b7a80c0f21a2b188a6a9246a1fd23",
+      "reason": "upstream_ward_name_discrepancy",
+      "comparisonUrl": "https://github.com/HackEAC/tanzania-locations-db/blob/6bc2e1fdda43059efb86b7abb172dc09b8ecb675/location-files/arusha.csv#L85",
+      "note": "Source ward differs from upstream at the same postcode and locality; preserve both for review, do not auto-correct."
+    },
+    {
+      "path": "locations/arusha.csv",
+      "sourceLine": 86,
+      "recordSha256": "7c780bc9968f12133a76ce13c2be7f87431c34a5179285983e297fdbffca693c",
+      "reason": "upstream_ward_name_discrepancy",
+      "comparisonUrl": "https://github.com/HackEAC/tanzania-locations-db/blob/6bc2e1fdda43059efb86b7abb172dc09b8ecb675/location-files/arusha.csv#L86",
+      "note": "Source ward differs from upstream at the same postcode and locality; preserve both for review, do not auto-correct."
+    }
+  ],
+  "files": [
+    {
+      "path": "locations/arusha.csv",
+      "sha256": "4629e9f43cfb45a7ef7e69a2ac773aa93eb78810ce61b4f728af36d4a5887a6b",
+      "rows": 1643
+    },
+    {
+      "path": "locations/dar-es-salaam.csv",
+      "sha256": "bc149e07c10b731ae4dc0d213138af78827534718dce9cd72c442a9028d90018",
+      "rows": 565
+    },
+    {
+      "path": "locations/dodoma.csv",
+      "sha256": "550886b5712c8d709838a30a4e3d3404c97b4d68043c4d067366f1f8630bccbf",
+      "rows": 3606
+    },
+    {
+      "path": "locations/geita.csv",
+      "sha256": "2267f1cdc8e4d7029ad2d393693f347c925d501d78e1a2e2033c612ce3e489f6",
+      "rows": 2321
+    },
+    {
+      "path": "locations/iringa.csv",
+      "sha256": "591f08851dea2e7e697b77e3c7cdeb68dc6c908932973479cb871ae18c106152",
+      "rows": 2077
+    },
+    {
+      "path": "locations/kagera.csv",
+      "sha256": "8ce53c04abe7e9f4d976ade7f35a2f29bb47f990dfbb936d05c7244bea8c8f51",
+      "rows": 3773
+    },
+    {
+      "path": "locations/katavi.csv",
+      "sha256": "81046f4ca9a19d817743c71c5fc94c05e4e4aa9a2769396a24155f871f7c8262",
+      "rows": 975
+    },
+    {
+      "path": "locations/kigoma.csv",
+      "sha256": "63a3708b4a674a94bb5e2ac935523a3f7ec05fe49a98cbebce72a5a3a6a2fdf7",
+      "rows": 1719
+    },
+    {
+      "path": "locations/kilimanjaro.csv",
+      "sha256": "5f8033fad8ebb61f0c78b7a341f477c5dc6da412c8b2255f2cd15b975a718f13",
+      "rows": 2319
+    },
+    {
+      "path": "locations/lindi.csv",
+      "sha256": "d59ee82fae54bc96dff4f9040928e04a6653bc56edf47e02b5fe02029a34e97a",
+      "rows": 2569
+    },
+    {
+      "path": "locations/manyara.csv",
+      "sha256": "25a7ee8939810084ea5c811f6320da11e69af5e6766069ec86d1836d455e8f68",
+      "rows": 2066
+    },
+    {
+      "path": "locations/mara.csv",
+      "sha256": "7916459bfe0b52c4f651fa1ea2f9599871d661fc34801fc5ec8a7e855e7168f0",
+      "rows": 2839
+    },
+    {
+      "path": "locations/mbeya.csv",
+      "sha256": "2accfd015659913c9741423f534e262b92e147c22ba049ef5fe69fda90eeca7a",
+      "rows": 3151
+    },
+    {
+      "path": "locations/morogoro.csv",
+      "sha256": "3801f3b061920912b1147afee3e4684c1436c448836bd1fbcacfec60c826b96d",
+      "rows": 3747
+    },
+    {
+      "path": "locations/mtwara.csv",
+      "sha256": "52e8b31a69890929ca25748f7fdd68440beb5bb498041dfe1f2e3a7ad9948e84",
+      "rows": 3564
+    },
+    {
+      "path": "locations/mwanza.csv",
+      "sha256": "17d8c6ca10f77c74c6dcb5595c2b0c1dc68f7c233d2b71c6c694eb774e3a327f",
+      "rows": 3791
+    },
+    {
+      "path": "locations/njombe.csv",
+      "sha256": "cd79688703dcdb650b18f20e5eb3b1876983bfe5b4659e27aab579aeef7d491d",
+      "rows": 1910
+    },
+    {
+      "path": "locations/pwani.csv",
+      "sha256": "6dd0c3b0416c47978add32530c5d9f6f853789c34dbf1fa90d8c71913591953e",
+      "rows": 1729
+    },
+    {
+      "path": "locations/rukwa.csv",
+      "sha256": "13ac24d00c6263f8918cb68961cf80d827d42bbd98749c744faacff9eeaea188",
+      "rows": 2021
+    },
+    {
+      "path": "locations/ruvuma.csv",
+      "sha256": "59e504ccd4f9f730c36dd7e1129a25e9175ad2239bdba2535f79e1fd1ed58077",
+      "rows": 3893
+    },
+    {
+      "path": "locations/shinyanga.csv",
+      "sha256": "39be152084fcabe03538fbdf0e840b49701e9927974c40821ccbdb3b5433c074",
+      "rows": 2838
+    },
+    {
+      "path": "locations/simiyu.csv",
+      "sha256": "daeb0b45fabb6201890bcd67b1810c375b72d68503c3b7dcaabbce11ae872d65",
+      "rows": 2799
+    },
+    {
+      "path": "locations/singida.csv",
+      "sha256": "aca47199de376033151fae3fde79f8224a575d91fe08f5dffd852ecb77718f79",
+      "rows": 2364
+    },
+    {
+      "path": "locations/songwe.csv",
+      "sha256": "4098cdb4860868026b7d8461ca5c745c992ad89c350315e9ec55f39053e2e8ae",
+      "rows": 1555
+    },
+    {
+      "path": "locations/tabora.csv",
+      "sha256": "d68c3a73e08973633972a7c33c3fa8f58f7ffd96696f3392b714a39843fb05cc",
+      "rows": 3865
+    },
+    {
+      "path": "locations/tanga.csv",
+      "sha256": "b03ebbe4a86cbbf49b4aad024cdef25405a17cb45cc700305f38cd17615277fe",
+      "rows": 4872
+    }
+  ]
+}
