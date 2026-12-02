@@ -1,0 +1,42 @@
+{
+  "sources": [
+    {
+      "filename": "nbs-zanzibar-volume1c.pdf",
+      "url": "https://www.nbs.go.tz/uploads/statistics/documents/en-1705484561-Administrative_units_Population_Distribution_Report_Tanzania_Zanzibar_volume1c.pdf",
+      "checkedAt": "2026-12-02T19:03:18.968421+00:00",
+      "maximumBytes": 20971520,
+      "status": 200,
+      "finalUrl": "https://www.nbs.go.tz/uploads/statistics/documents/en-1705484561-Administrative_units_Population_Distribution_Report_Tanzania_Zanzibar_volume1c.pdf",
+      "contentType": "application/pdf",
+      "bytes": 3742984,
+      "sha256": "bccf08bf8a2953b10a1ccb88c0827dcf22918c0e7d07bfb54052ad9f5950e851"
+    },
+    {
+      "filename": "tcra-postcode-plan-2026.pdf",
+      "url": "https://www.tcra.go.tz/tovuti/National_Postcode_Allocation_Plan_2026_1_110964160895632383418247645780320214921783440412507_a5c9a346eb.pdf",
+      "checkedAt": "2026-12-02T19:03:18.968940+00:00",
+      "maximumBytes": 20971520,
+      "status": 200,
+      "finalUrl": "https://www.tcra.go.tz/tovuti/National_Postcode_Allocation_Plan_2026_1_110964160895632383418247645780320214921783440412507_a5c9a346eb.pdf",
+      "contentType": "application/pdf",
+      "bytes": 1006388,
+      "sha256": "ea99e46bda044cea4629f085497727837e3c946d188e7f84976cc40bbb540ef0"
+    },
+    {
+      "filename": "nbs-geography-metadata.json",
+      "url": "https://microdata.nbs.go.tz/index.php/metadata/export/49/json",
+      "checkedAt": "2026-12-02T19:03:18.971945+00:00",
+      "maximumBytes": 20971520,
+      "status": 200,
+      "finalUrl": "https://microdata.nbs.go.tz/index.php/metadata/export/49/json",
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 6579,
+      "sha256": "3016e0796d5ec63e65d692bcf3f13729e6204ba7570f10dbce8924a14ec399f0"
+    }
+  ],
+  "tools": {
+    "pdftotext": null,
+    "fitz": false,
+    "shapely": false
+  }
+}

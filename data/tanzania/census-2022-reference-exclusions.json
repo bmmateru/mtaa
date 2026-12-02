@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-02",
+  "referenceSha256": "c5b990b90058aa706c555121517cdae39363b57e0d1e843d42f46492a597600b",
+  "referenceVersion": "2022-PHC-derived-v0.1",
+  "purpose": "Exclude evidence-identified aggregate rows from review-only candidate generation; preserve the existing reference IDs and source snapshot. This is not a database migration or replacement crosswalk.",
+  "exclusions": [
+    {
+      "referenceId": "tz2022:s:mjini-magharibi/mjini-municipal-council/magharibi-a",
+      "reason": "council_aggregate_misclassified_as_shehia",
+      "sourceName": "Magharibi A",
+      "evidenceUrls": [
+        "https://www.nbs.go.tz/uploads/statistics/documents/en-1705484561-Administrative_units_Population_Distribution_Report_Tanzania_Zanzibar_volume1c.pdf#page=38"
+      ],
+      "evidenceLocator": "Printed page 25 (PDF page 38), Table 3.0 council summary above Table 3.1 shehia listing; the actual Mjini shehia list contains 56 rows over printed pages 25-26."
+    },
+    {
+      "referenceId": "tz2022:s:mjini-magharibi/mjini-municipal-council/magharibi-b",
+      "reason": "council_aggregate_misclassified_as_shehia",
+      "sourceName": "Magharibi B",
+      "evidenceUrls": [
+        "https://www.nbs.go.tz/uploads/statistics/documents/en-1705484561-Administrative_units_Population_Distribution_Report_Tanzania_Zanzibar_volume1c.pdf#page=38"
+      ],
+      "evidenceLocator": "Printed page 25 (PDF page 38), Table 3.0 council summary above Table 3.1 shehia listing; the actual Mjini shehia list contains 56 rows over printed pages 25-26."
+    },
+    {
+      "referenceId": "tz2022:s:mjini-magharibi/mjini-municipal-council/mjini",
+      "reason": "council_aggregate_misclassified_as_shehia",
+      "sourceName": "Mjini",
+      "evidenceUrls": [
+        "https://www.nbs.go.tz/uploads/statistics/documents/en-1705484561-Administrative_units_Population_Distribution_Report_Tanzania_Zanzibar_volume1c.pdf#page=38"
+      ],
+      "evidenceLocator": "Printed page 25 (PDF page 38), Table 3.0 council summary above Table 3.1 shehia listing; the actual Mjini shehia list contains 56 rows over printed pages 25-26."
+    }
+  ]
+}

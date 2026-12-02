@@ -6,6 +6,19 @@
 
 A package consisting of all Tanzania locations from region to streets in a easy accessible way made by [kalebu](https://github.com/kalebu)
 
+## Mtaa 2.0 data preparation
+
+The legacy data contains 26 mainland region labels and does not include the five
+Zanzibar regions. Its postal districts, ward postcodes, streets and places need
+source review before they can serve as a current administrative directory.
+
+The new [offline import tools](docs/geography/MTAA_LEGACY_IMPORT.md) verify the
+original CSV snapshot, retain provenance, and quarantine conflicting records.
+The [reference reconciliation tool](docs/geography/REFERENCE_RECONCILIATION.md)
+prepares name candidates for review while preserving existing reference IDs.
+Neither tool publishes data or changes the existing Python API. See the
+[compatibility and migration notes](docs/geography/MTAA_2_COMPATIBILITY.md).
+
 [![Become a patron](pictures/become_a_patron_button.png)](https://www.patreon.com/kalebujordan)
 
 ## A strory behind

@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "nbs-2022-ward-shapefiles",
+  "checkedOn": "2026-12-02",
+  "assetUrl": "https://www.nbs.go.tz/uploads/statistics/documents/en-1714652282-TANZANIA_2022PHC_WARD_SHAPEFILES.zip",
+  "sha256": "a81eecf5021d1904d2d57a3c5ea40b8c3f538cd5b227e8d68a302653a6d1466e",
+  "bytes": 10419963,
+  "httpStatus": 200,
+  "httpLastModified": "Sun, 19 Apr 2026 08:13:16 GMT",
+  "archiveComponents": [
+    {
+      "name": "TANZANIA_2022PHC_WARDS_SHAPEFILES.cpg",
+      "bytes": 5,
+      "compressedBytes": 5
+    },
+    {
+      "name": "TANZANIA_2022PHC_WARDS_SHAPEFILES.dbf",
+      "bytes": 2945810,
+      "compressedBytes": 226478
+    },
+    {
+      "name": "TANZANIA_2022PHC_WARDS_SHAPEFILES.prj",
+      "bytes": 354,
+      "compressedBytes": 221
+    },
+    {
+      "name": "TANZANIA_2022PHC_WARDS_SHAPEFILES.sbn",
+      "bytes": 46092,
+      "compressedBytes": 29156
+    },
+    {
+      "name": "TANZANIA_2022PHC_WARDS_SHAPEFILES.sbx",
+      "bytes": 3564,
+      "compressedBytes": 1635
+    },
+    {
+      "name": "TANZANIA_2022PHC_WARDS_SHAPEFILES.shp",
+      "bytes": 18035048,
+      "compressedBytes": 10134672
+    },
+    {
+      "name": "TANZANIA_2022PHC_WARDS_SHAPEFILES.shp.xml",
+      "bytes": 11997,
+      "compressedBytes": 2600
+    },
+    {
+      "name": "TANZANIA_2022PHC_WARDS_SHAPEFILES.shx",
+      "bytes": 34852,
+      "compressedBytes": 23966
+    }
+  ],
+  "attributeSchema": [
+    {
+      "name": "OBJECTID_1",
+      "type": "N",
+      "length": 10,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "OBJECTID",
+      "type": "N",
+      "length": 10,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "reg_code",
+      "type": "C",
+      "length": 50,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "reg_name",
+      "type": "C",
+      "length": 50,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "dist_code",
+      "type": "C",
+      "length": 50,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "dist_name",
+      "type": "C",
+      "length": 50,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "counc_code",
+      "type": "C",
+      "length": 50,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "counc_name",
+      "type": "C",
+      "length": 50,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "const_code",
+      "type": "C",
+      "length": 50,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "const_name",
+      "type": "C",
+      "length": 50,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "div_code",
+      "type": "C",
+      "length": 50,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "div_name",
+      "type": "C",
+      "length": 50,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "ward_code",
+      "type": "C",
+      "length": 50,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "ward_name",
+      "type": "C",
+      "length": 50,
+      "decimalPlaces": 0
+    },
+    {
+      "name": "Shape_Leng",
+      "type": "F",
+      "length": 19,
+      "decimalPlaces": 11
+    },
+    {
+      "name": "Shape_Le_1",
+      "type": "F",
+      "length": 19,
+      "decimalPlaces": 11
+    },
+    {
+      "name": "Shape_Area",
+      "type": "F",
+      "length": 19,
+      "decimalPlaces": 11
+    }
+  ],
+  "encoding": "UTF-8",
+  "featureCounts": {
+    "total": 4344,
+    "mainland": 3956,
+    "zanzibar": 388
+  },
+  "regionCount": 31,
+  "districtCount": 150,
+  "councilCount": 195,
+  "deletedDbfRecords": 0,
+  "fieldUniqueValueCounts": {
+    "OBJECTID_1": 4344,
+    "OBJECTID": 4341,
+    "reg_code": 31,
+    "reg_name": 31,
+    "dist_code": 8,
+    "dist_name": 150,
+    "counc_code": 12,
+    "counc_name": 195,
+    "const_code": 9,
+    "const_name": 264,
+    "div_code": 7,
+    "div_name": 666,
+    "ward_code": 138,
+    "ward_name": 3992,
+    "Shape_Leng": 4341,
+    "Shape_Le_1": 4344,
+    "Shape_Area": 4344
+  },
+  "scopedCodeUniqueCounts": {
+    "region": 31,
+    "district": 150,
+    "council": 195,
+    "councilWithoutDistrict": 84,
+    "ward": 4339,
+    "wardWithDivision": 4344
+  },
+  "codeWidths": {
+    "reg_code": [
+      2
+    ],
+    "dist_code": [
+      2
+    ],
+    "counc_code": [
+      2
+    ],
+    "const_code": [
+      1
+    ],
+    "div_code": [
+      1
+    ],
+    "ward_code": [
+      3
+    ]
+  },
+  "geometry": {
+    "fileCode": 9994,
+    "version": 1000,
+    "type": 5,
+    "featureCount": 4344,
+    "recordTypes": {
+      "5": 4344
+    },
+    "bbox": [
+      3294464.326699998,
+      -1309731.0571000017,
+      4502443.7135,
+      -108896.18319999939
+    ],
+    "completeByteLength": true,
+    "crs": "WGS_1984_World_Mercator",
+    "epsg": 3395,
+    "unit": "metre",
+    "prj": "PROJCS[\"WGS_1984_World_Mercator\",GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Mercator\"],PARAMETER[\"False_Easting\",0.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",0.0],PARAMETER[\"Standard_Parallel_1\",0.0],UNIT[\"Meter\",1.0]]",
+    "epsgEvidence": "Embedded .shp.xml ProjectedCoordinateSystem contains WKID 3395 and EPSG authority 3395.",
+    "topologicalValidityChecked": false,
+    "certifiedLegalBoundaries": false
+  },
+  "zanzibarCouncilFeatureCounts": {
+    "Baraza la Mji Kaskazini A": 44,
+    "Baraza la Mji Kaskazini B": 31,
+    "Halmashauri ya Wilaya ya Kusini": 21,
+    "Baraza la Mji Kati": 42,
+    "Baraza la Manispaa Magharibi B": 34,
+    "Baraza la Manispaa Magharibi A": 31,
+    "Baraza la Manispaa Mjini": 56,
+    "Halmashauri ya Wilaya Micheweni": 25,
+    "Baraza la Mji Wete": 36,
+    "Baraza la Mji Chake Chake": 32,
+    "Baraza la Mji Mkoani": 36
+  },
+  "collisionsFile": "nbs-2022-code-collisions.json",
+  "method": "Standard-library ZIP/DBF/SHP header and record inspection of a bounded official-host HTTPS download. ZIP content was read in memory without extracting archive paths. No third-party GIS packages were installed.",
+  "rights": "This evidence records observations; it does not confer source-data redistribution rights or activate a canonical crosswalk."
+}

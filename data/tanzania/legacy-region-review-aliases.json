@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "kind": "mtaa-region-name-review-aliases",
+  "sourceManifestCanonicalSha256": "1cf7c6fac9649cd6e2de7b4caaf97dd7308b02d50c778ca19107a3791ac5be72",
+  "referenceSha256": "c5b990b90058aa706c555121517cdae39363b57e0d1e843d42f46492a597600b",
+  "aliases": [
+    {
+      "id": "dar-es-salaam-region-label-v1",
+      "sourceRegionName": "DAR-ES-SALAAM",
+      "sourceRegionPostalPrefix": "11",
+      "referenceRegionId": "tz2022:r:dar-es-salaam",
+      "referenceRegionName": "Dar Es Salaam",
+      "scope": "review_candidates_only",
+      "reason": "The pinned legacy region label differs only in punctuation/case from the pinned reference and the official TCRA regional postcode publication. This alias is confined to the region label; postal districts, councils and ward identities are not assigned or inferred.",
+      "evidenceUrls": [
+        "https://github.com/bmmateru/mtaa/blob/dbaa4b932be2573fc14817e2f9086cb5e9ee3a08/locations/dar-es-salaam.csv",
+        "https://www.tcra.go.tz/services/publication-of-postcode-list",
+        "https://www.nbs.go.tz/uploads/statistics/documents/en-1701704402-Administrative_units_Population_Distribution_Report_Tanzania_volume1a.pdf"
+      ],
+      "evidenceLocator": "Legacy CSV region/prefix columns contain DAR-ES-SALAAM and 11; TCRA regional list item 2 names Dar Es Salaam 11000 (Coastal Zone); the pinned reference region is tz2022:r:dar-es-salaam named Dar Es Salaam."
+    }
+  ]
+}

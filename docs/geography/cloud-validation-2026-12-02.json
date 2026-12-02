@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-12-02",
+  "environment": {
+    "provider": "Vercel Sandbox",
+    "sessionId": "sbx_JFZFBSHhE90EhhowzLUhkWCWmA0N",
+    "image": "vercel/sandbox/universal@sha256:ab5c366dfa74a8f0b32686114c4abaf24b5870ff6a1edb4ccb174eae85a556cd",
+    "vcpus": 1,
+    "memoryMiB": 2048,
+    "persistent": false,
+    "timeoutMs": 900000,
+    "networkHosts": [
+      "www.nbs.go.tz",
+      "nbs.go.tz",
+      "www.tcra.go.tz",
+      "tcra.go.tz",
+      "microdata.nbs.go.tz"
+    ],
+    "packagesInstalled": [],
+    "stopped": true,
+    "stopVerifiedBy": "vercel_stop_session returned success",
+    "status": "stopped",
+    "stopReason": "requested",
+    "sessionDurationMs": 615678,
+    "activeCpuDurationMs": 5697,
+    "ingressBytes": 15595385,
+    "egressBytes": 241573,
+    "stoppedAt": "2026-12-02T19:12:27.062Z"
+  },
+  "suite": {
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "scripts/geography",
+      "-p",
+      "test_*.py"
+    ],
+    "commandId": "cmd_fbea6288d74546bd89780555e735",
+    "exitCode": 0,
+    "durationMs": 334,
+    "testsRun": 57,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "successful": true,
+    "seconds": 0.227,
+    "allSourceHashesVerified": true
+  },
+  "sourceHashes": {
+    "scripts/geography/import_mtaa_legacy.py": "6c8e9eb8139628cd1dac42d312a29b21897266edc344f136e499a6355786dd90",
+    "scripts/geography/test_import_mtaa_legacy.py": "c152980ea714bbf69ff7a982f24dfc4cf4708ea421aa741a6fb913574764dc25",
+    "scripts/geography/reconcile_mtaa_reference.py": "25e4b7106167b3d4f298f8c52967f26f0e88b062ce594f5fd8de27c49abdec48",
+    "scripts/geography/test_reconcile_mtaa_reference.py": "8cdc98f365946ec67ebe93bf0d3aa175c0cc032de123aba5b2517bfb064d85ff",
+    "data/tanzania/mtaa-legacy-source-manifest.json": "afb7f06abe5afc25640839e0754e5b299ada171e323d9795f95a0788f86fb42f",
+    "data/tanzania/census-2022-reference-exclusions.json": "4bcc6a84f3a11c226aa07b613ee5b9f9fbf854d25fb704f2c0cead9fd51edb86",
+    "scripts/geography/validate_uuid_crosswalk.py": "57e210176a0482947a7c2eee991d2e4b7a4a960e488c5e2e8c9647c0f6dce614",
+    "scripts/geography/test_validate_uuid_crosswalk.py": "0bf3facd764193b06a2447207aebdc07ece8b0f03bafcdb0bcbeeeb2cff76cc7",
+    "data/tanzania/legacy-region-review-aliases.json": "8626ab138f7ba9ca50ba64af15ffbadf5f844c7e14622a8af669079be79d0a32"
+  },
+  "bundleSha256": "9ffa35f9a511fab8a8932f461c8559aef7da615cb6d6d35fb57a83760bf80812",
+  "incrementalBundleSha256": "bc5f5efc72b5265fe90c834f0cdb3bdde7ddbb39540cd20689c0693046eda135"
+}
