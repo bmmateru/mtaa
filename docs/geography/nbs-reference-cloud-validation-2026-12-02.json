@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-12-02",
+  "status": "passed",
+  "scope": "Offline reconciliation of every pinned NBS feature with the immutable reference and exact retirement overlay. Review candidates only; no production database, UUID/parent assignment, coordinate transformation or activation.",
+  "baseCommit": "4b35943c5b88af65aad6ecd8dafc822851763894",
+  "sourceFileSha256": {
+    "README.md": "8c0c28fbb47597629983b5decdb588a7251a97b3347e81cac2373b2cd73a4e61",
+    "scripts/geography/reconcile_nbs_reference.py": "40d885c86cbc990403017080195d5c34aa6a3713b71266202631a5ab0e74b7c0",
+    "scripts/geography/test_reconcile_nbs_reference.py": "8ba70f6b97a8d04b93757e48f9352e9903ea732e73d39717ba0c4abd0be38613",
+    "data/tanzania/nbs-reference-review-inputs.json": "14b56ade85724bc643e40e9c3a4673e1f713c915ce70995db5a45b3fa07f91eb",
+    "data/tanzania/nbs-reference-review-aliases.json": "91cdf2e34e5f60f0bf7ab5eaa1922222e24dff1f500a5c123f622bfdeb53e929",
+    "data/tanzania/nbs-reference-review-findings.json": "f4f1789f05fd13a3092a1677e6690fb9c3d60e276fdcd3f99b32062a23f4da5b",
+    "docs/geography/NBS_REFERENCE_RECONCILIATION.md": "6f8ea6b03b0d7be3a29596d3e33ded3243bf543149dcd378e1ec6f32d66c8940"
+  },
+  "supportingPythonSha256": {
+    "scripts/geography/import_mtaa_legacy.py": "6c8e9eb8139628cd1dac42d312a29b21897266edc344f136e499a6355786dd90",
+    "scripts/geography/import_nbs_wards.py": "4281953031e7221a0f75ac09c678c5cc709acdedd36455fb023bcc9c91d27de6",
+    "scripts/geography/reconcile_mtaa_reference.py": "25e4b7106167b3d4f298f8c52967f26f0e88b062ce594f5fd8de27c49abdec48",
+    "scripts/geography/test_import_mtaa_legacy.py": "c152980ea714bbf69ff7a982f24dfc4cf4708ea421aa741a6fb913574764dc25",
+    "scripts/geography/test_import_nbs_wards.py": "bbc3704b06a9197e1c32de16b4fcebbe14916f3c75df759eb5f694312e89c483",
+    "scripts/geography/test_reconcile_mtaa_reference.py": "8cdc98f365946ec67ebe93bf0d3aa175c0cc032de123aba5b2517bfb064d85ff",
+    "scripts/geography/test_validate_uuid_crosswalk.py": "0bf3facd764193b06a2447207aebdc07ece8b0f03bafcdb0bcbeeeb2cff76cc7",
+    "scripts/geography/validate_uuid_crosswalk.py": "57e210176a0482947a7c2eee991d2e4b7a4a960e488c5e2e8c9647c0f6dce614"
+  },
+  "inputPins": {
+    "schemaVersion": 1,
+    "contract": "mtaa-nbs-reference-inputs-v1",
+    "sourceUseApproval": "data/tanzania/source-use-approval-2026-12-02.json",
+    "nbs": {
+      "manifestSha256": "60e8829e984bbe3a469e9a142f6371b12b2d8b6be5cb8239a15526b6659c5b21",
+      "sourceManifestSha256": "86d9e54445be9e2e9fa41067d51f441d0bccc36e14f4810270fd958a5e1872ed",
+      "archiveSha256": "a81eecf5021d1904d2d57a3c5ea40b8c3f538cd5b227e8d68a302653a6d1466e",
+      "namespace": "nbs-2022-ward-shapefiles",
+      "version": "2022PHC-public-archive-inspected-2026-12-02",
+      "features": 4344,
+      "stagedFeatures": 4315,
+      "quarantinedFeatures": 29
+    },
+    "reference": {
+      "sha256": "c5b990b90058aa706c555121517cdae39363b57e0d1e843d42f46492a597600b",
+      "version": "2022-PHC-derived-v0.1",
+      "counts": {
+        "regions": 31,
+        "councils": 190,
+        "wards": 4331
+      }
+    },
+    "retirements": {
+      "sha256": "59079bd1d516798cc820231ad042de3eb2e9514c568799118adb8e7dd7f3fb53",
+      "dataVersion": "2022-PHC-derived-v0.2",
+      "retiredPlaces": 3,
+      "activeFeatures": 4328
+    },
+    "aliases": {
+      "sha256": "91cdf2e34e5f60f0bf7ab5eaa1922222e24dff1f500a5c123f622bfdeb53e929"
+    },
+    "note": "The reference and retirement files are externally supplied. Every ID is preserved; retired IDs are excluded from active candidates and never redirected. Parent-name discrepancies and missing councils remain review findings."
+  },
+  "sourceAcquisition": {
+    "url": "https://www.nbs.go.tz/uploads/statistics/documents/en-1714652282-TANZANIA_2022PHC_WARD_SHAPEFILES.zip",
+    "checkedAt": "2026-12-02T20:00:32.574392+00:00",
+    "status": 200,
+    "contentType": "application/zip",
+    "lastModified": "Sun, 19 Apr 2026 08:13:16 GMT",
+    "bytes": 10419963,
+    "sha256": "a81eecf5021d1904d2d57a3c5ea40b8c3f538cd5b227e8d68a302653a6d1466e",
+    "verified": true
+  },
+  "stagingAcceptance": {
+    "sourceManifestSha256": "86d9e54445be9e2e9fa41067d51f441d0bccc36e14f4810270fd958a5e1872ed",
+    "stagingManifestSha256": "60e8829e984bbe3a469e9a142f6371b12b2d8b6be5cb8239a15526b6659c5b21",
+    "all4344DbfAndShpProvenanceRowsVerified": true,
+    "twoStagingRunsByteIdentical": true,
+    "rawArchivePublished": false
+  },
+  "environment": {
+    "provider": "Vercel Sandbox",
+    "image": "vercel/sandbox/python@sha256:726b9b750543bdd46d9035b212a8c141442b6689ba86e9df03b7b87c6e0b9bf2",
+    "python": "3.14.10",
+    "vcpus": 1,
+    "memoryMiB": 2048,
+    "timeoutMs": 300000,
+    "persistent": false,
+    "networkHosts": [],
+    "exposedPorts": [],
+    "packagesInstalled": false,
+    "productionCredentialsSupplied": false,
+    "status": "stopped",
+    "stopReason": "requested",
+    "elapsedMs": 154974,
+    "activeCpuMs": 6511,
+    "ingressBytes": 1870267,
+    "egressBytes": 34381
+  },
+  "inputHashesVerifiedBeforeAndAfter": true,
+  "unitTests": {
+    "command": "python3 -m unittest discover -s scripts/geography -p 'test_*.py' -v",
+    "tests": 97,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "exitCode": 0,
+    "logSha256": "18d039697918832eeb20dc85c8557bcd8308ab98f111d57c294af92f2fe02dff"
+  },
+  "actualDatasetAcceptance": {
+    "status": "passed",
+    "python": "3.14.10",
+    "twoRunsIdentical": true,
+    "outputSha256": {
+      "audit.json": "29b6c3253b43e7938ea85d7f4c3d1b0e0f0876227ec70b493988c422f2a022f1",
+      "council-review.json": "7529701c8aef05dd064e645915051780e7a50ebc8a49d14140f4361d46a38888",
+      "discrepancies.ndjson": "9830362da3c5e792b3906dd81777dfc0e5c88078e0ae230cb9c0fbfdcd654ab5",
+      "manifest.json": "2ef31b9a20573188d7dd934255c41bac24952ce73d430d87b3911712c0b5d83a",
+      "reference-review.ndjson": "c0b21d91796742d529c4c61e7116630880d4237b3c205a22442573ba29a6ede9",
+      "retired-reference.ndjson": "6581ced32505f25882fd039b56e219e034bfefec85841232aa005ca3b607a6d5",
+      "source-review.ndjson": "d9bf2b27129fd394d18a1adad3b14605bfb8d64d4949ab7b2ed73ef5199ac81a"
+    },
+    "audit": {
+      "activationAllowed": false,
+      "activeReferenceFeatureKinds": {
+        "shehia": 388,
+        "ward": 3940
+      },
+      "activeReferenceFeatures": 4328,
+      "activeReferenceFeaturesOutsideUnambiguousReviewPairs": 285,
+      "candidateEdges": 4072,
+      "countDeltaExplanation": "Both sides retain every row. Unambiguous nonquarantined one-to-one review pairs cancel; the two remaining feature totals differ by the same net coverage delta.",
+      "existingIdentifiersChanged": 0,
+      "parentAssignments": 0,
+      "rawReferenceFeatures": 4331,
+      "referenceCouncils": 190,
+      "referenceCouncilsOutsideUnambiguousReviewPairs": 5,
+      "referenceMatchStatusCounts": {
+        "no_source_path_candidate": 256,
+        "single_path_candidate": 4043,
+        "source_quarantined": 29
+      },
+      "retiredReferenceFeatures": 3,
+      "sourceCouncilMatchStatusCounts": {
+        "explicit_council_alias_candidate": 185,
+        "unmatched_council": 10
+      },
+      "sourceCouncils": 195,
+      "sourceCouncilsOutsideUnambiguousReviewPairs": 10,
+      "sourceFeatureKinds": {
+        "shehia": 388,
+        "ward": 3956
+      },
+      "sourceFeatures": 4344,
+      "sourceFeaturesOutsideUnambiguousReviewPairs": 301,
+      "sourceMatchStatusCounts": {
+        "explicit_alias_path_candidate": 4072,
+        "unmatched_council": 200,
+        "unmatched_feature_name": 72
+      },
+      "sourceMinusActiveReferenceFeatures": 16,
+      "sourceMinusReferenceCouncils": 5,
+      "sourceQuarantinedFeatures": 29,
+      "sourceStagedFeatures": 4315,
+      "unambiguousNonquarantinedReviewPairs": 4043,
+      "unambiguousReviewCouncilPairs": 185,
+      "uuidAssignments": 0
+    },
+    "regionalFeatureDeltas": {
+      "Kigoma": 2,
+      "Kilimanjaro": 1,
+      "Njombe": 1,
+      "Pwani": 11,
+      "Ruvuma": 1
+    },
+    "allSourceIdsAndProvenancePreserved": true,
+    "allActiveReferenceIdsPreserved": true,
+    "allRetiredIdsNonselectable": true,
+    "all29QuarantinedSourceRowsRemainIneligible": true,
+    "nkomaAmbiguityPreserved": true,
+    "actualSourceFeaturesChecked": 4344,
+    "actualReferenceFeaturesChecked": 4328,
+    "assignments": 0,
+    "activationAllowed": false
+  },
+  "independentAliasReview": {
+    "aliases": 185,
+    "sourceAndTargetScopesUnique": true,
+    "localNamesUnchanged": true,
+    "regionNamesMatch": true,
+    "councilTypePhrases": 8,
+    "counts": {
+      "District Council": 133,
+      "Town Council": 25,
+      "City Council": 6,
+      "Municipal Council": 21
+    },
+    "reviewCandidatesOnly": true,
+    "freshPdfTranscriptionClaimed": false
+  },
+  "limits": [
+    "The 29 original source conflicts remain quarantined and ineligible.",
+    "All three retired IDs remain nonselectable without replacements.",
+    "Same-name parent correlations are nonexclusive review hints; Itilima/Nkoma retains both Bariadi Town and Meatu District paths.",
+    "These checks establish deterministic comparison and input preservation, not current legal boundaries, topology validity or reviewed application membership."
+  ]
+}

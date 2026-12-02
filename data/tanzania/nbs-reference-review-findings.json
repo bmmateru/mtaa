@@ -1,0 +1,3210 @@
+{
+  "schemaVersion": 1,
+  "contract": "mtaa-nbs-reference-review-findings-v1",
+  "checkedOn": "2026-12-02",
+  "inputs": {
+    "pinsManifestSha256": "14b56ade85724bc643e40e9c3a4673e1f713c915ce70995db5a45b3fa07f91eb",
+    "reconciliationManifestSha256": "2ef31b9a20573188d7dd934255c41bac24952ce73d430d87b3911712c0b5d83a"
+  },
+  "audit": {
+    "activationAllowed": false,
+    "activeReferenceFeatureKinds": {
+      "shehia": 388,
+      "ward": 3940
+    },
+    "activeReferenceFeatures": 4328,
+    "activeReferenceFeaturesOutsideUnambiguousReviewPairs": 285,
+    "candidateEdges": 4072,
+    "countDeltaExplanation": "Both sides retain every row. Unambiguous nonquarantined one-to-one review pairs cancel; the two remaining feature totals differ by the same net coverage delta.",
+    "existingIdentifiersChanged": 0,
+    "parentAssignments": 0,
+    "rawReferenceFeatures": 4331,
+    "referenceCouncils": 190,
+    "referenceCouncilsOutsideUnambiguousReviewPairs": 5,
+    "referenceMatchStatusCounts": {
+      "no_source_path_candidate": 256,
+      "single_path_candidate": 4043,
+      "source_quarantined": 29
+    },
+    "retiredReferenceFeatures": 3,
+    "sourceCouncilMatchStatusCounts": {
+      "explicit_council_alias_candidate": 185,
+      "unmatched_council": 10
+    },
+    "sourceCouncils": 195,
+    "sourceCouncilsOutsideUnambiguousReviewPairs": 10,
+    "sourceFeatureKinds": {
+      "shehia": 388,
+      "ward": 3956
+    },
+    "sourceFeatures": 4344,
+    "sourceFeaturesOutsideUnambiguousReviewPairs": 301,
+    "sourceMatchStatusCounts": {
+      "explicit_alias_path_candidate": 4072,
+      "unmatched_council": 200,
+      "unmatched_feature_name": 72
+    },
+    "sourceMinusActiveReferenceFeatures": 16,
+    "sourceMinusReferenceCouncils": 5,
+    "sourceQuarantinedFeatures": 29,
+    "sourceStagedFeatures": 4315,
+    "unambiguousNonquarantinedReviewPairs": 4043,
+    "unambiguousReviewCouncilPairs": 185,
+    "uuidAssignments": 0
+  },
+  "regionsWithCountDifferences": [
+    {
+      "activeReferenceFeatures": 122,
+      "name": "Geita",
+      "referenceCouncils": 5,
+      "referenceRegionId": "tz2022:r:geita",
+      "sourceCouncilsInExactRegionNameScope": 6,
+      "sourceFeaturesInExactRegionNameScope": 122,
+      "sourceMinusActiveReferenceFeatures": 0,
+      "sourceMinusReferenceCouncils": 1
+    },
+    {
+      "activeReferenceFeatures": 58,
+      "name": "Katavi",
+      "referenceCouncils": 4,
+      "referenceRegionId": "tz2022:r:katavi",
+      "sourceCouncilsInExactRegionNameScope": 5,
+      "sourceFeaturesInExactRegionNameScope": 58,
+      "sourceMinusActiveReferenceFeatures": 0,
+      "sourceMinusReferenceCouncils": 1
+    },
+    {
+      "activeReferenceFeatures": 137,
+      "name": "Kigoma",
+      "referenceCouncils": 8,
+      "referenceRegionId": "tz2022:r:kigoma",
+      "sourceCouncilsInExactRegionNameScope": 8,
+      "sourceFeaturesInExactRegionNameScope": 139,
+      "sourceMinusActiveReferenceFeatures": 2,
+      "sourceMinusReferenceCouncils": 0
+    },
+    {
+      "activeReferenceFeatures": 168,
+      "name": "Kilimanjaro",
+      "referenceCouncils": 7,
+      "referenceRegionId": "tz2022:r:kilimanjaro",
+      "sourceCouncilsInExactRegionNameScope": 7,
+      "sourceFeaturesInExactRegionNameScope": 169,
+      "sourceMinusActiveReferenceFeatures": 1,
+      "sourceMinusReferenceCouncils": 0
+    },
+    {
+      "activeReferenceFeatures": 106,
+      "name": "Njombe",
+      "referenceCouncils": 5,
+      "referenceRegionId": "tz2022:r:njombe",
+      "sourceCouncilsInExactRegionNameScope": 6,
+      "sourceFeaturesInExactRegionNameScope": 107,
+      "sourceMinusActiveReferenceFeatures": 1,
+      "sourceMinusReferenceCouncils": 1
+    },
+    {
+      "activeReferenceFeatures": 122,
+      "name": "Pwani",
+      "referenceCouncils": 8,
+      "referenceRegionId": "tz2022:r:pwani",
+      "sourceCouncilsInExactRegionNameScope": 9,
+      "sourceFeaturesInExactRegionNameScope": 133,
+      "sourceMinusActiveReferenceFeatures": 11,
+      "sourceMinusReferenceCouncils": 1
+    },
+    {
+      "activeReferenceFeatures": 172,
+      "name": "Ruvuma",
+      "referenceCouncils": 8,
+      "referenceRegionId": "tz2022:r:ruvuma",
+      "sourceCouncilsInExactRegionNameScope": 8,
+      "sourceFeaturesInExactRegionNameScope": 173,
+      "sourceMinusActiveReferenceFeatures": 1,
+      "sourceMinusReferenceCouncils": 0
+    },
+    {
+      "activeReferenceFeatures": 133,
+      "name": "Simiyu",
+      "referenceCouncils": 5,
+      "referenceRegionId": "tz2022:r:simiyu",
+      "sourceCouncilsInExactRegionNameScope": 6,
+      "sourceFeaturesInExactRegionNameScope": 133,
+      "sourceMinusActiveReferenceFeatures": 0,
+      "sourceMinusReferenceCouncils": 1
+    }
+  ],
+  "councilCountAccounting": {
+    "source": 195,
+    "reference": 190,
+    "literalBilingualReviewPairs": 185,
+    "sourceOutsideThosePairs": 10,
+    "referenceOutsideThosePairs": 5,
+    "netDifference": 5,
+    "explanation": "Five source council labels have no literal reference counterpart. Five further council label/type variants are retained unresolved on both sides."
+  },
+  "missingReferenceCouncilLabels": [
+    {
+      "sourceCodes": [
+        "06",
+        "01",
+        "11"
+      ],
+      "sourceRegionName": "Pwani",
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Bagamoyo",
+      "sourceFeatures": 11,
+      "reason": "No literal council label counterpart in the pinned reference",
+      "sameNameInRegionEvidence": [],
+      "replacementCouncilId": null
+    },
+    {
+      "sourceCodes": [
+        "22",
+        "01",
+        "32"
+      ],
+      "sourceRegionName": "Njombe",
+      "sourceCouncilName": "Halmashauri ya Mji wa Makambako",
+      "sourceFeatures": 12,
+      "reason": "No literal council label counterpart in the pinned reference",
+      "sameNameInRegionEvidence": [
+        {
+          "assignmentAllowed": false,
+          "namePairCount": 12,
+          "referenceCouncilId": "tz2022:c:njombe/njombe-town-council",
+          "referenceCouncilName": "NJOMBE TOWN COUNCIL",
+          "referenceFeatureCount": 12,
+          "sourceFeatureCount": 12
+        }
+      ],
+      "replacementCouncilId": null
+    },
+    {
+      "sourceCodes": [
+        "23",
+        "02",
+        "11"
+      ],
+      "sourceRegionName": "Katavi",
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Tanganyika",
+      "sourceFeatures": 16,
+      "reason": "No literal council label counterpart in the pinned reference",
+      "sameNameInRegionEvidence": [
+        {
+          "assignmentAllowed": false,
+          "namePairCount": 16,
+          "referenceCouncilId": "tz2022:c:katavi/nsimbo-district-council",
+          "referenceCouncilName": "NSIMBO DISTRICT COUNCIL",
+          "referenceFeatureCount": 16,
+          "sourceFeatureCount": 16
+        }
+      ],
+      "replacementCouncilId": null
+    },
+    {
+      "sourceCodes": [
+        "24",
+        "02",
+        "11"
+      ],
+      "sourceRegionName": "Simiyu",
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Itilima",
+      "sourceFeatures": 22,
+      "reason": "No literal council label counterpart in the pinned reference",
+      "sameNameInRegionEvidence": [
+        {
+          "assignmentAllowed": false,
+          "namePairCount": 22,
+          "referenceCouncilId": "tz2022:c:simiyu/bariadi-town-council",
+          "referenceCouncilName": "BARIADI TOWN COUNCIL",
+          "referenceFeatureCount": 22,
+          "sourceFeatureCount": 22
+        },
+        {
+          "assignmentAllowed": false,
+          "namePairCount": 1,
+          "referenceCouncilId": "tz2022:c:simiyu/meatu-district-council",
+          "referenceCouncilName": "Meatu District Council",
+          "referenceFeatureCount": 1,
+          "sourceFeatureCount": 1
+        }
+      ],
+      "replacementCouncilId": null
+    },
+    {
+      "sourceCodes": [
+        "25",
+        "02",
+        "11"
+      ],
+      "sourceRegionName": "Geita",
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Nyang'hwale",
+      "sourceFeatures": 15,
+      "reason": "No literal council label counterpart in the pinned reference",
+      "sameNameInRegionEvidence": [
+        {
+          "assignmentAllowed": false,
+          "namePairCount": 15,
+          "referenceCouncilId": "tz2022:c:geita/geita-town-council",
+          "referenceCouncilName": "GEITA TOWN COUNCIL",
+          "referenceFeatureCount": 15,
+          "sourceFeatureCount": 15
+        }
+      ],
+      "replacementCouncilId": null
+    }
+  ],
+  "unresolvedCouncilNameOrTypeVariants": [
+    {
+      "sourceCodes": [
+        "09",
+        "01",
+        "33"
+      ],
+      "sourceCouncilName": "Halmashauri ya Manispaa ya Mtwara Mikindani",
+      "referenceCouncilIdForReview": "tz2022:c:mtwara/mtwara-municipal-council",
+      "referenceCouncilName": "MTWARA MUNICIPAL COUNCIL",
+      "sourceFeatures": 18,
+      "referenceFeatures": 18,
+      "equalNormalizedChildNames": 18,
+      "discrepancy": "Additional source council name component: Mikindani",
+      "aliasApplied": false,
+      "reviewState": "unresolved",
+      "parentAssignments": 0
+    },
+    {
+      "sourceCodes": [
+        "16",
+        "03",
+        "23"
+      ],
+      "sourceCouncilName": "Halmashauri ya Manispaa Kigoma Ujiji",
+      "referenceCouncilIdForReview": "tz2022:c:kigoma/kigoma-municipal-council",
+      "referenceCouncilName": "KIGOMA MUNICIPAL COUNCIL",
+      "sourceFeatures": 19,
+      "referenceFeatures": 18,
+      "equalNormalizedChildNames": 18,
+      "discrepancy": "Additional source council name component: Ujiji",
+      "aliasApplied": false,
+      "reviewState": "unresolved",
+      "parentAssignments": 0
+    },
+    {
+      "sourceCodes": [
+        "17",
+        "03",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Shinyanga",
+      "referenceCouncilIdForReview": "tz2022:c:shinyanga/shinyanga-distict-council",
+      "referenceCouncilName": "Shinyanga Distict Council",
+      "sourceFeatures": 26,
+      "referenceFeatures": 26,
+      "equalNormalizedChildNames": 26,
+      "discrepancy": "Reference spells District as Distict",
+      "aliasApplied": false,
+      "reviewState": "unresolved",
+      "parentAssignments": 0
+    },
+    {
+      "sourceCodes": [
+        "25",
+        "03",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashuari ya Wilaya ya Mbogwe",
+      "referenceCouncilIdForReview": "tz2022:c:geita/mbogwe-district-council",
+      "referenceCouncilName": "Mbogwe District Council",
+      "sourceFeatures": 17,
+      "referenceFeatures": 17,
+      "equalNormalizedChildNames": 17,
+      "discrepancy": "Source spells Halmashauri as Halmashuari",
+      "aliasApplied": false,
+      "reviewState": "unresolved",
+      "parentAssignments": 0
+    },
+    {
+      "sourceCodes": [
+        "51",
+        "01",
+        "12"
+      ],
+      "sourceCouncilName": "Baraza la Mji Kaskazini A",
+      "referenceCouncilIdForReview": "tz2022:c:kaskazini-unguja/kaskazini-a-district-council",
+      "referenceCouncilName": "Kaskazini A District Council",
+      "sourceFeatures": 44,
+      "referenceFeatures": 44,
+      "equalNormalizedChildNames": 44,
+      "discrepancy": "Council type differs: source Mji/Town versus reference District",
+      "aliasApplied": false,
+      "reviewState": "unresolved",
+      "parentAssignments": 0
+    }
+  ],
+  "crossParentNameEvidence": [
+    {
+      "sourceCodes": [
+        "22",
+        "01",
+        "32"
+      ],
+      "sourceCouncilName": "Halmashauri ya Mji wa Makambako",
+      "referenceCouncilId": "tz2022:c:njombe/njombe-town-council",
+      "referenceCouncilName": "NJOMBE TOWN COUNCIL",
+      "evidence": "Equal ward/shehia names at the specified different reference parent; comparisons are nonexclusive and are not identity matches or parent reassignments.",
+      "sourceFeatures": 12,
+      "pairs": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:0bee8ff42a7b6ebd9d1f8b2b523e766ec86f6b5bc28c5702bcc3142525baf53d",
+          "sourceRow": 3153,
+          "sourceName": "Majengo",
+          "referenceId": "tz2022:w:njombe/njombe-town-council/majengo",
+          "referenceName": "Majengo",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:11f6d45cc9a605a537d718aafa28dd1b33e1b3fe8d073f89ee2bcbafc7e17858",
+          "sourceRow": 3148,
+          "sourceName": "Mwembetogwa",
+          "referenceId": "tz2022:w:njombe/njombe-town-council/mwembetogwa",
+          "referenceName": "Mwembetogwa",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:4883afd1c0c063f33ccdebd23cc79f996d7e44a6b9589ba7598cef9ceada67fa",
+          "sourceRow": 3152,
+          "sourceName": "Maguvani",
+          "referenceId": "tz2022:w:njombe/njombe-town-council/maguvani",
+          "referenceName": "Maguvani",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:5b0b27344f05d30568465220c156dcc85445df14d106875929311654f8550374",
+          "sourceRow": 3146,
+          "sourceName": "Mlowa",
+          "referenceId": "tz2022:w:njombe/njombe-town-council/mlowa",
+          "referenceName": "Mlowa",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:6fb5d6f991fa4afef4b108bea45c3ba1c473351e6398dd65e4721c313d45b291",
+          "sourceRow": 3155,
+          "sourceName": "Kivavi",
+          "referenceId": "tz2022:w:njombe/njombe-town-council/kivavi",
+          "referenceName": "Kivavi",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:72c705baa1c9fc4d2650f9d8002729169f9cf88fc02ec864d764e058a00eef55",
+          "sourceRow": 3145,
+          "sourceName": "Mjimwema",
+          "referenceId": "tz2022:w:njombe/njombe-town-council/mjimwema",
+          "referenceName": "Mjimwema",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [
+            "nbs-2022-ward-shapefiles:feature:a2865eca957d075397745bc249816586f314bf64127cbbf2319dac5df85e3ec2"
+          ],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:8291e7114e4e6998154747bc761273dcdebb4251a030f0778a988dd38814a9b9",
+          "sourceRow": 3144,
+          "sourceName": "Makambako",
+          "referenceId": "tz2022:w:njombe/njombe-town-council/makambako",
+          "referenceName": "Makambako",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:91c142632869f4d857f57a605d41e42a828b798e2343a6fc9e58b06b28400081",
+          "sourceRow": 3147,
+          "sourceName": "Lyamkena",
+          "referenceId": "tz2022:w:njombe/njombe-town-council/lyamkena",
+          "referenceName": "Lyamkena",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:9959f90b64eeaa0b0b075ff241b8e90bfe546bdd27c1a6a6d563946a9787e5d0",
+          "sourceRow": 3151,
+          "sourceName": "Utengule",
+          "referenceId": "tz2022:w:njombe/njombe-town-council/utengule",
+          "referenceName": "Utengule",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:c15916f3eac012a14d20db2ad4f0ea34c57bed793774d09b16aad3b8c472b7e7",
+          "sourceRow": 3149,
+          "sourceName": "Mahongole",
+          "referenceId": "tz2022:w:njombe/njombe-town-council/mahongole",
+          "referenceName": "Mahongole",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:d5de8075c253821f34fc26265a0f0ef4c3c49896a2da5e6a61ec0bc8b6a7fc60",
+          "sourceRow": 3154,
+          "sourceName": "Kitisi",
+          "referenceId": "tz2022:w:njombe/njombe-town-council/kitisi",
+          "referenceName": "Kitisi",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:e2e6f753ea7d238fbc79631f7a16837a17c8f12e2ba487d96d8e41741bcc8c4a",
+          "sourceRow": 3150,
+          "sourceName": "Kitandililo",
+          "referenceId": "tz2022:w:njombe/njombe-town-council/kitandililo",
+          "referenceName": "Kitandililo",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        }
+      ],
+      "parentAssignments": 0
+    },
+    {
+      "sourceCodes": [
+        "23",
+        "02",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Tanganyika",
+      "referenceCouncilId": "tz2022:c:katavi/nsimbo-district-council",
+      "referenceCouncilName": "NSIMBO DISTRICT COUNCIL",
+      "evidence": "Equal ward/shehia names at the specified different reference parent; comparisons are nonexclusive and are not identity matches or parent reassignments.",
+      "sourceFeatures": 16,
+      "pairs": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:02a949d7ab8d447bdc3fdd84abbb4bb82babcfd6bf09f41ae7f05581705dc4e8",
+          "sourceRow": 3262,
+          "sourceName": "Katuma",
+          "referenceId": "tz2022:w:katavi/nsimbo-district-council/katuma",
+          "referenceName": "Katuma",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:2a9e904b21d780b0cc866e446a9e26a62348271d5e059130a019e265f8d37cc7",
+          "sourceRow": 3255,
+          "sourceName": "Kabungu",
+          "referenceId": "tz2022:w:katavi/nsimbo-district-council/kabungu",
+          "referenceName": "Kabungu",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:2ff416a6e7389fb8d0dfac014a8c36c1d324973d7cef8fa61af617a51999a38e",
+          "sourceRow": 3257,
+          "sourceName": "Bulamata",
+          "referenceId": "tz2022:w:katavi/nsimbo-district-council/bulamata",
+          "referenceName": "Bulamata",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:30ca646e61bc601f939a1ea1f4e39db334ccb85d0608ae2ea37cfe9e9f6835cc",
+          "sourceRow": 3261,
+          "sourceName": "Mwese",
+          "referenceId": "tz2022:w:katavi/nsimbo-district-council/mwese",
+          "referenceName": "Mwese",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:3a561bc1d4e62c8206b19a4a6f479dd5abd6a94ac7302d59771360940b30ab82",
+          "sourceRow": 3260,
+          "sourceName": "Mnyagala",
+          "referenceId": "tz2022:w:katavi/nsimbo-district-council/mnyagala",
+          "referenceName": "Mnyagala",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:3e26650e173cf1659234131c9d7b0d7e6ae489ba6c49655be7b6b212be40cb9b",
+          "sourceRow": 3268,
+          "sourceName": "Isengule",
+          "referenceId": "tz2022:w:katavi/nsimbo-district-council/isengule",
+          "referenceName": "Isengule",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:48faacbed2c7fcffd968ce05dcf7444a8d190fb233d37b6cceb316f714ac0a08",
+          "sourceRow": 3264,
+          "sourceName": "Kasekese",
+          "referenceId": "tz2022:w:katavi/nsimbo-district-council/kasekese",
+          "referenceName": "Kasekese",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:53a74c8c9ace572af4eb0d7478da35d5bc11973654575fe5180426d68adfee00",
+          "sourceRow": 3254,
+          "sourceName": "Mpandandogo",
+          "referenceId": "tz2022:w:katavi/nsimbo-district-council/mpandandogo",
+          "referenceName": "Mpandandogo",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:6b50f719295a88f1f294c6f983520d12d22aeac6921061d8112d8c1bef866317",
+          "sourceRow": 3256,
+          "sourceName": "Ilangu",
+          "referenceId": "tz2022:w:katavi/nsimbo-district-council/ilangu",
+          "referenceName": "Ilangu",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:7bee0fb4a3617263b5b0db6872d6345ebe615389a58100a05011f094a99442ef",
+          "sourceRow": 3258,
+          "sourceName": "Ipwaga",
+          "referenceId": "tz2022:w:katavi/nsimbo-district-council/ipwaga",
+          "referenceName": "Ipwaga",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:9053db312b985c0b29caa2a8a3310ff8764931bd18e190ab9aff9daca950dcff",
+          "sourceRow": 3266,
+          "sourceName": "Karema",
+          "referenceId": "tz2022:w:katavi/nsimbo-district-council/karema",
+          "referenceName": "Karema",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:a0effb8bb29c420c2cff9d050862fde4eb06c299f0ae9841361c0266a5d9c81f",
+          "sourceRow": 3265,
+          "sourceName": "Ikola",
+          "referenceId": "tz2022:w:katavi/nsimbo-district-council/ikola",
+          "referenceName": "Ikola",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:b5f669785521e63645017441fd4e155589d9c4baa7fdeaeec90de71a756925cf",
+          "sourceRow": 3259,
+          "sourceName": "Tongwe",
+          "referenceId": "tz2022:w:katavi/nsimbo-district-council/tongwe",
+          "referenceName": "Tongwe",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:c23b6dea30753baeff39642e1e8c195757051e14fcd521dbd1f45d413c51fecc",
+          "sourceRow": 3267,
+          "sourceName": "Kapalamsenga",
+          "referenceId": "tz2022:w:katavi/nsimbo-district-council/kapalamsenga",
+          "referenceName": "Kapalamsenga",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:f38be75a301ad75716271eb970e0fb2396db76e0739b35a13484cdb74dd8eb60",
+          "sourceRow": 3263,
+          "sourceName": "Sibwesa",
+          "referenceId": "tz2022:w:katavi/nsimbo-district-council/sibwesa",
+          "referenceName": "Sibwesa",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:f5ff4aef08cd66557eefec72f11a51bd7e5f84f83e5c644ed6ac5293931a4613",
+          "sourceRow": 3253,
+          "sourceName": "Mishamo",
+          "referenceId": "tz2022:w:katavi/nsimbo-district-council/mishamo",
+          "referenceName": "Mishamo",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        }
+      ],
+      "parentAssignments": 0
+    },
+    {
+      "sourceCodes": [
+        "24",
+        "02",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Itilima",
+      "referenceCouncilId": "tz2022:c:simiyu/bariadi-town-council",
+      "referenceCouncilName": "BARIADI TOWN COUNCIL",
+      "evidence": "Equal ward/shehia names at the specified different reference parent; comparisons are nonexclusive and are not identity matches or parent reassignments.",
+      "sourceFeatures": 22,
+      "pairs": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:10170188720b10b61fdced947607b58c09dc3b4d7fb5094e22f4bf11f385ba71",
+          "sourceRow": 3334,
+          "sourceName": "Kinang'weli",
+          "referenceId": "tz2022:w:simiyu/bariadi-town-council/kinang-weli",
+          "referenceName": "Kinang'weli",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:1ef8b2bcbbc3fb17ffb04975c310f4f7e5573c4bebc1abafbe0a8fec0f880a95",
+          "sourceRow": 3329,
+          "sourceName": "Mwamapalala",
+          "referenceId": "tz2022:w:simiyu/bariadi-town-council/mwamapalala",
+          "referenceName": "Mwamapalala",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:28d62522169f4c9ebd65843db13df2a11eb77065fdb23bd1a4356d8827bf4d1a",
+          "sourceRow": 3315,
+          "sourceName": "Bumera",
+          "referenceId": "tz2022:w:simiyu/bariadi-town-council/bumera",
+          "referenceName": "Bumera",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:2c78e55979eaf6886066e33a5d0401a555c427a040784440e2eafe9f36fe3dca",
+          "sourceRow": 3323,
+          "sourceName": "Chinamili",
+          "referenceId": "tz2022:w:simiyu/bariadi-town-council/chinamili",
+          "referenceName": "Chinamili",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:2dcab90a31142385d126f0fdf7f078036a52552e53c5152a82295a4e44da635c",
+          "sourceRow": 3330,
+          "sourceName": "Nyamalapa",
+          "referenceId": "tz2022:w:simiyu/bariadi-town-council/nyamalapa",
+          "referenceName": "Nyamalapa",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:2f5cea1f8c7ade958eeb14dc88b0b6786206039a2bd5bab52a2f28b9dea4f2c6",
+          "sourceRow": 3336,
+          "sourceName": "Sawida",
+          "referenceId": "tz2022:w:simiyu/bariadi-town-council/sawida",
+          "referenceName": "Sawida",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:4b9b50600617d41dc5c2576294af927f232876f294201dc0c865392e61a7c0f0",
+          "sourceRow": 3319,
+          "sourceName": "Mwaswale",
+          "referenceId": "tz2022:w:simiyu/bariadi-town-council/mwaswale",
+          "referenceName": "Mwaswale",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:55c37cce3f0e2d2e2f0485504758484d37b2b4addcada79c237f1d5665018cbf",
+          "sourceRow": 3327,
+          "sourceName": "Nkoma",
+          "referenceId": "tz2022:w:simiyu/bariadi-town-council/nkoma",
+          "referenceName": "Nkoma",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [
+            {
+              "council": "Meatu District Council",
+              "councilId": "tz2022:c:simiyu/meatu-district-council",
+              "id": "tz2022:w:simiyu/meatu-district-council/nkoma",
+              "kind": "ward",
+              "name": "Nkoma",
+              "region": "Simiyu",
+              "regionId": "tz2022:r:simiyu"
+            }
+          ],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:567a75c7618eee37f7bb46fa8e79e222bfeddcfd8a0c78f702e2ef0079ae18fb",
+          "sourceRow": 3317,
+          "sourceName": "Mwamtani",
+          "referenceId": "tz2022:w:simiyu/bariadi-town-council/mwamtani",
+          "referenceName": "Mwamtani",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:5759a278a42f519f91513214197b5e36b99dcb1398616a76c4643b98ee2a7a13",
+          "sourceRow": 3333,
+          "sourceName": "Zagayu",
+          "referenceId": "tz2022:w:simiyu/bariadi-town-council/zagayu",
+          "referenceName": "Zagayu",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:5b6b21579473e507be46aed5e908287e57757c0430af9989981ecd1dcd0680c1",
+          "sourceRow": 3325,
+          "sourceName": "Lagangabilili",
+          "referenceId": "tz2022:w:simiyu/bariadi-town-council/lagangabilili",
+          "referenceName": "Lagangabilili",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:5c9d11324472c11e1eb2b7820012542a6c9311de741c90f6dcdcd964ec243943",
+          "sourceRow": 3322,
+          "sourceName": "Migato",
+          "referenceId": "tz2022:w:simiyu/bariadi-town-council/migato",
+          "referenceName": "Migato",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:5f31b285c24c2c6beade1f5f0dc448d02f8a66672b87f4fa2a6a4a4fc606f7d1",
+          "sourceRow": 3320,
+          "sourceName": "Nkuyu",
+          "referenceId": "tz2022:w:simiyu/bariadi-town-council/nkuyu",
+          "referenceName": "Nkuyu",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:6ec59f463ae1c10e539dd485791f53d641d0c7760996f3372065454bf06df069",
+          "sourceRow": 3328,
+          "sourceName": "Mwalushu",
+          "referenceId": "tz2022:w:simiyu/bariadi-town-council/mwalushu",
+          "referenceName": "Mwalushu",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:98de1e4281a8b48657582a71822f7fb62a68b19252dc4236009cd6b2ddc6f7aa",
+          "sourceRow": 3324,
+          "sourceName": "Ndolelezi",
+          "referenceId": "tz2022:w:simiyu/bariadi-town-council/ndolelezi",
+          "referenceName": "Ndolelezi",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:9e59ee91de15c5b06a3bf2e4ec80ab96a88a95f4fbf3cd1333fbf2fb0047378c",
+          "sourceRow": 3332,
+          "sourceName": "Nhobora",
+          "referenceId": "tz2022:w:simiyu/bariadi-town-council/nhobora",
+          "referenceName": "Nhobora",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:b0ecce6cb554822b90addbfdcb764a3b8dfb453ac0035fd1aae8f1be70abf75a",
+          "sourceRow": 3335,
+          "sourceName": "Mbita",
+          "referenceId": "tz2022:w:simiyu/bariadi-town-council/mbita",
+          "referenceName": "Mbita",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:cb29c95158f12d33246c81a21658eaf8b5cb961272b77b88023e7b5cd3cf0f34",
+          "sourceRow": 3326,
+          "sourceName": "Budalabujiga",
+          "referenceId": "tz2022:w:simiyu/bariadi-town-council/budalabujiga",
+          "referenceName": "Budalabujiga",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:e83b5858341c2a6e0ecbaebfadae432610a4f6c42bbe77bad61307c681f5fee8",
+          "sourceRow": 3331,
+          "sourceName": "Luguru",
+          "referenceId": "tz2022:w:simiyu/bariadi-town-council/luguru",
+          "referenceName": "Luguru",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:e95e4c49c1ae9177b5ec3c4dc4a66d28e3718de4a3a72f0192595f6eeebde3a8",
+          "sourceRow": 3316,
+          "sourceName": "Ikindilo",
+          "referenceId": "tz2022:w:simiyu/bariadi-town-council/ikindilo",
+          "referenceName": "Ikindilo",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:f0e9c142230e182355399efb4cadc7b427b8df2860728c88de7526f64c0dde2f",
+          "sourceRow": 3321,
+          "sourceName": "Mhunze",
+          "referenceId": "tz2022:w:simiyu/bariadi-town-council/mhunze",
+          "referenceName": "Mhunze",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:ff6fd3afdb2aee76adf1f55b73302fa28ea5aacbd92dc161cd217b620e2cff12",
+          "sourceRow": 3318,
+          "sourceName": "Sagata",
+          "referenceId": "tz2022:w:simiyu/bariadi-town-council/sagata",
+          "referenceName": "Sagata",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        }
+      ],
+      "parentAssignments": 0
+    },
+    {
+      "sourceCodes": [
+        "25",
+        "02",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Nyang'hwale",
+      "referenceCouncilId": "tz2022:c:geita/geita-town-council",
+      "referenceCouncilName": "GEITA TOWN COUNCIL",
+      "evidence": "Equal ward/shehia names at the specified different reference parent; comparisons are nonexclusive and are not identity matches or parent reassignments.",
+      "sourceFeatures": 15,
+      "pairs": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:17e73b25ab5171d1398621b0ff6ab4e5e06e40c5ea4acb2b7d6dd302cd7d9241",
+          "sourceRow": 3468,
+          "sourceName": "Nyabulanda",
+          "referenceId": "tz2022:w:geita/geita-town-council/nyabulanda",
+          "referenceName": "Nyabulanda",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:1dfdc5b8e34bd3e56191014545318214f0f6358031d6ef28621976954ea19363",
+          "sourceRow": 3478,
+          "sourceName": "Bukwimba",
+          "referenceId": "tz2022:w:geita/geita-town-council/bukwimba",
+          "referenceName": "Bukwimba",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:269eb77d1431390f663c69e99e6581ec9da58e8de8a95c6e83c98efed852d00a",
+          "sourceRow": 3469,
+          "sourceName": "Nyang'hwale",
+          "referenceId": "tz2022:w:geita/geita-town-council/nyang-hwale",
+          "referenceName": "Nyang'hwale",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:29ebfea0e125ff04b07f7fe0fd1713da4deee42613b3d44d447df6fdb1e2b2ea",
+          "sourceRow": 3473,
+          "sourceName": "Nyijundu",
+          "referenceId": "tz2022:w:geita/geita-town-council/nyijundu",
+          "referenceName": "Nyijundu",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:427a1de9a7df29ffa158827668e45ae900501f897f0cf1e92e8818a4e42005ec",
+          "sourceRow": 3480,
+          "sourceName": "Nundu",
+          "referenceId": "tz2022:w:geita/geita-town-council/nundu",
+          "referenceName": "Nundu",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:447a17ca150b5c2fdd040c6a728629d33561f8eb2ff45c7b833395fbe2039a20",
+          "sourceRow": 3477,
+          "sourceName": "Izunya",
+          "referenceId": "tz2022:w:geita/geita-town-council/izunya",
+          "referenceName": "Izunya",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:5d089bec7073665444225b9aa0cf20de4b0fd049a7884af273a3d385fcc4d519",
+          "sourceRow": 3474,
+          "sourceName": "Nyamtukuza",
+          "referenceId": "tz2022:w:geita/geita-town-council/nyamtukuza",
+          "referenceName": "Nyamtukuza",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:729f4500314150623c5d49dcc0f793b714557aba2aeb40bb5b246f8eec07a29d",
+          "sourceRow": 3471,
+          "sourceName": "Busolwa",
+          "referenceId": "tz2022:w:geita/geita-town-council/busolwa",
+          "referenceName": "Busolwa",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:8b3c467fea4dd014773c1be8e1175e3c288ae813ac05e21e6ebee8d40b178d4c",
+          "sourceRow": 3476,
+          "sourceName": "Kharumwa",
+          "referenceId": "tz2022:w:geita/geita-town-council/kharumwa",
+          "referenceName": "Kharumwa",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:bf3393e5eac6a7ea903ec01e2666e4113490e0dc31b2cd26bdd78efe639c2e7b",
+          "sourceRow": 3467,
+          "sourceName": "Mwingiro",
+          "referenceId": "tz2022:w:geita/geita-town-council/mwingiro",
+          "referenceName": "Mwingiro",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:cca731e895ff5b080a1465f789b88126a55641b12d710f35a7d9948caa88b7e5",
+          "sourceRow": 3475,
+          "sourceName": "Nyugwa",
+          "referenceId": "tz2022:w:geita/geita-town-council/nyugwa",
+          "referenceName": "Nyugwa",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:d3cfd7810451ed30f697b6f624875c7c918bca0e539d814e2dc1c22acf851afe",
+          "sourceRow": 3466,
+          "sourceName": "Shabaka",
+          "referenceId": "tz2022:w:geita/geita-town-council/shabaka",
+          "referenceName": "Shabaka",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:dbda451a0777b6ea75c5c7b412de52ce0bd8622cb764305b140381c438ca0367",
+          "sourceRow": 3472,
+          "sourceName": "Kakora",
+          "referenceId": "tz2022:w:geita/geita-town-council/kakora",
+          "referenceName": "Kakora",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:de0a984033dfc4a33feb57dc62776acc53c3db27fd571d26bfd30978ba5e4445",
+          "sourceRow": 3470,
+          "sourceName": "Kaboha",
+          "referenceId": "tz2022:w:geita/geita-town-council/kaboha",
+          "referenceName": "Kaboha",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:e0bbd06857e52c78012e020adc63e0a84a9f49084e532c83625856e25089b117",
+          "sourceRow": 3479,
+          "sourceName": "Kafita",
+          "referenceId": "tz2022:w:geita/geita-town-council/kafita",
+          "referenceName": "Kafita",
+          "otherNbsFeatureAlreadyHasThisPathCandidate": [],
+          "otherSameNameReferencePathsInRegion": [],
+          "exclusiveIdentityMatch": false
+        }
+      ],
+      "parentAssignments": 0
+    }
+  ],
+  "crossParentNameEvidenceSummary": {
+    "sourceFeatures": 65,
+    "distinctReferenceIds": 65,
+    "referenceIdsWithoutAnotherExactPathCandidate": 64,
+    "referenceIdsAlreadyHavingAnotherSourcePathCandidate": 1,
+    "parentAssignments": 0,
+    "comparisonsAreExclusiveIdentityMatches": false,
+    "comparisonsWithOtherSameNameReferencePaths": 1
+  },
+  "fifteenSourceFeatureNamesAbsentFromTheirReferenceRegion": [
+    {
+      "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:2d1f4f41dfc8fbe8b7948dbfbd19448b54643b5e53d52d43db9c500aa2ae90b8",
+      "sourceRow": 996,
+      "sourceCodes": {
+        "const": "1",
+        "counc": "11",
+        "dist": "01",
+        "div": "1",
+        "reg": "06",
+        "ward": "063"
+      },
+      "sourcePath": {
+        "constituency": "Bagamoyo",
+        "council": "Halmashauri ya Wilaya ya Bagamoyo",
+        "district": "Bagamoyo",
+        "division": "Mwambao",
+        "kind": "ward",
+        "name": "Nianjema",
+        "region": "Pwani"
+      },
+      "finding": "No exact same-kind/name reference feature anywhere within the exact-name region scope",
+      "proposedReferenceId": null
+    },
+    {
+      "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:5575e1bc78c3fd1b56c1d2af5efaa2e9d072f0695b4cbc96320166f21f5888dc",
+      "sourceRow": 1000,
+      "sourceCodes": {
+        "const": "1",
+        "counc": "11",
+        "dist": "01",
+        "div": "2",
+        "reg": "06",
+        "ward": "083"
+      },
+      "sourcePath": {
+        "constituency": "Bagamoyo",
+        "council": "Halmashauri ya Wilaya ya Bagamoyo",
+        "district": "Bagamoyo",
+        "division": "Yombo",
+        "kind": "ward",
+        "name": "Kiromo",
+        "region": "Pwani"
+      },
+      "finding": "No exact same-kind/name reference feature anywhere within the exact-name region scope",
+      "proposedReferenceId": null
+    },
+    {
+      "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:5fb484b4b686b3f5d69976d2267eb7f9cb1eead301b7c78bb47e7adc178cdf8f",
+      "sourceRow": 1003,
+      "sourceCodes": {
+        "const": "1",
+        "counc": "11",
+        "dist": "01",
+        "div": "2",
+        "reg": "06",
+        "ward": "113"
+      },
+      "sourcePath": {
+        "constituency": "Bagamoyo",
+        "council": "Halmashauri ya Wilaya ya Bagamoyo",
+        "district": "Bagamoyo",
+        "division": "Yombo",
+        "kind": "ward",
+        "name": "Mapinga",
+        "region": "Pwani"
+      },
+      "finding": "No exact same-kind/name reference feature anywhere within the exact-name region scope",
+      "proposedReferenceId": null
+    },
+    {
+      "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:5fed4d61f5027a3254e0967b7b4341c71c1a7e9d4845cb837ca96bda40b2dfc0",
+      "sourceRow": 995,
+      "sourceCodes": {
+        "const": "1",
+        "counc": "11",
+        "dist": "01",
+        "div": "1",
+        "reg": "06",
+        "ward": "053"
+      },
+      "sourcePath": {
+        "constituency": "Bagamoyo",
+        "council": "Halmashauri ya Wilaya ya Bagamoyo",
+        "district": "Bagamoyo",
+        "division": "Mwambao",
+        "kind": "ward",
+        "name": "Kisutu",
+        "region": "Pwani"
+      },
+      "finding": "No exact same-kind/name reference feature anywhere within the exact-name region scope",
+      "proposedReferenceId": null
+    },
+    {
+      "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:64a7c0e30851eedfff18e3d93b4b724b535cfc28ded901846cc1a3f87d7c6cc2",
+      "sourceRow": 998,
+      "sourceCodes": {
+        "const": "1",
+        "counc": "11",
+        "dist": "01",
+        "div": "2",
+        "reg": "06",
+        "ward": "011"
+      },
+      "sourcePath": {
+        "constituency": "Bagamoyo",
+        "council": "Halmashauri ya Wilaya ya Bagamoyo",
+        "district": "Bagamoyo",
+        "division": "Yombo",
+        "kind": "ward",
+        "name": "Fukayosi",
+        "region": "Pwani"
+      },
+      "finding": "No exact same-kind/name reference feature anywhere within the exact-name region scope",
+      "proposedReferenceId": null
+    },
+    {
+      "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:8f9fbf75e4f986eb5bd4b681d91841e500b748036ed4d3eb693c7a443f5283b2",
+      "sourceRow": 994,
+      "sourceCodes": {
+        "const": "1",
+        "counc": "11",
+        "dist": "01",
+        "div": "1",
+        "reg": "06",
+        "ward": "043"
+      },
+      "sourcePath": {
+        "constituency": "Bagamoyo",
+        "council": "Halmashauri ya Wilaya ya Bagamoyo",
+        "district": "Bagamoyo",
+        "division": "Mwambao",
+        "kind": "ward",
+        "name": "Magomeni",
+        "region": "Pwani"
+      },
+      "finding": "No exact same-kind/name reference feature anywhere within the exact-name region scope",
+      "proposedReferenceId": null
+    },
+    {
+      "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:98ae30a481e0289eb4e782241a71eefdf95cba9966261ee8b288f42e93a5ec16",
+      "sourceRow": 997,
+      "sourceCodes": {
+        "const": "1",
+        "counc": "11",
+        "dist": "01",
+        "div": "1",
+        "reg": "06",
+        "ward": "073"
+      },
+      "sourcePath": {
+        "constituency": "Bagamoyo",
+        "council": "Halmashauri ya Wilaya ya Bagamoyo",
+        "district": "Bagamoyo",
+        "division": "Mwambao",
+        "kind": "ward",
+        "name": "Dunda",
+        "region": "Pwani"
+      },
+      "finding": "No exact same-kind/name reference feature anywhere within the exact-name region scope",
+      "proposedReferenceId": null
+    },
+    {
+      "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:ae411bd09c7a430a97e97e63cace6c800a080fd9ae15e11143bc2efb6f07b966",
+      "sourceRow": 993,
+      "sourceCodes": {
+        "const": "1",
+        "counc": "11",
+        "dist": "01",
+        "div": "1",
+        "reg": "06",
+        "ward": "023"
+      },
+      "sourcePath": {
+        "constituency": "Bagamoyo",
+        "council": "Halmashauri ya Wilaya ya Bagamoyo",
+        "district": "Bagamoyo",
+        "division": "Mwambao",
+        "kind": "ward",
+        "name": "Makurunge",
+        "region": "Pwani"
+      },
+      "finding": "No exact same-kind/name reference feature anywhere within the exact-name region scope",
+      "proposedReferenceId": null
+    },
+    {
+      "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:d307e200129f246d99b4f6308a0e6c5005a9c743c1babf6946f47ec922dfb119",
+      "sourceRow": 1001,
+      "sourceCodes": {
+        "const": "1",
+        "counc": "11",
+        "dist": "01",
+        "div": "2",
+        "reg": "06",
+        "ward": "093"
+      },
+      "sourcePath": {
+        "constituency": "Bagamoyo",
+        "council": "Halmashauri ya Wilaya ya Bagamoyo",
+        "district": "Bagamoyo",
+        "division": "Yombo",
+        "kind": "ward",
+        "name": "Zinga",
+        "region": "Pwani"
+      },
+      "finding": "No exact same-kind/name reference feature anywhere within the exact-name region scope",
+      "proposedReferenceId": null
+    },
+    {
+      "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:e0c669c223fdac0b42c6161a6f785c5068fcbb2af2401d21278e0a5e80831779",
+      "sourceRow": 999,
+      "sourceCodes": {
+        "const": "1",
+        "counc": "11",
+        "dist": "01",
+        "div": "2",
+        "reg": "06",
+        "ward": "031"
+      },
+      "sourcePath": {
+        "constituency": "Bagamoyo",
+        "council": "Halmashauri ya Wilaya ya Bagamoyo",
+        "district": "Bagamoyo",
+        "division": "Yombo",
+        "kind": "ward",
+        "name": "Yombo",
+        "region": "Pwani"
+      },
+      "finding": "No exact same-kind/name reference feature anywhere within the exact-name region scope",
+      "proposedReferenceId": null
+    },
+    {
+      "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:ffbd7261e0c12fac1ea16645ab7989ac3fa05eb151816c0847c3b7246b21eef8",
+      "sourceRow": 1002,
+      "sourceCodes": {
+        "const": "1",
+        "counc": "11",
+        "dist": "01",
+        "div": "2",
+        "reg": "06",
+        "ward": "103"
+      },
+      "sourcePath": {
+        "constituency": "Bagamoyo",
+        "council": "Halmashauri ya Wilaya ya Bagamoyo",
+        "district": "Bagamoyo",
+        "division": "Yombo",
+        "kind": "ward",
+        "name": "Kerege",
+        "region": "Pwani"
+      },
+      "finding": "No exact same-kind/name reference feature anywhere within the exact-name region scope",
+      "proposedReferenceId": null
+    },
+    {
+      "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:d0c2ddc9597dbefd6800dda1dc4e3fa7939e81d2f503c8b91fab2ef47256a0f7",
+      "sourceRow": 447,
+      "sourceCodes": {
+        "const": "1",
+        "counc": "13",
+        "dist": "04",
+        "div": "1",
+        "reg": "03",
+        "ward": "012"
+      },
+      "sourcePath": {
+        "constituency": "Moshi Mjini",
+        "council": "Halmashauri ya Manispaa ya Moshi",
+        "district": "Moshi",
+        "division": "Moshi Magharibi",
+        "kind": "ward",
+        "name": "Kilimanjaro",
+        "region": "Kilimanjaro"
+      },
+      "finding": "No exact same-kind/name reference feature anywhere within the exact-name region scope",
+      "proposedReferenceId": null
+    },
+    {
+      "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:bf871e8fa28865d79d8504bba2ddb4030ad7638f9d82f9280976f652d28232ae",
+      "sourceRow": 1640,
+      "sourceCodes": {
+        "const": "1",
+        "counc": "23",
+        "dist": "02",
+        "div": "2",
+        "reg": "10",
+        "ward": "092"
+      },
+      "sourcePath": {
+        "constituency": "Songea Mjini",
+        "council": "Halmashauri ya Manispaa ya Songea",
+        "district": "Songea",
+        "division": "Magharibi",
+        "kind": "ward",
+        "name": "Ruvuma",
+        "region": "Ruvuma"
+      },
+      "finding": "No exact same-kind/name reference feature anywhere within the exact-name region scope",
+      "proposedReferenceId": null
+    },
+    {
+      "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:9097bf38cc30793dc57a13b1c0b5dd991153dab0ed158db5a81d64d18d51a0dc",
+      "sourceRow": 2471,
+      "sourceCodes": {
+        "const": "1",
+        "counc": "11",
+        "dist": "01",
+        "div": "1",
+        "reg": "16",
+        "ward": "041"
+      },
+      "sourcePath": {
+        "constituency": "Muhambwe",
+        "council": "Halmashauri ya Wilaya ya Kibondo",
+        "district": "Kibondo",
+        "division": "Kibondo",
+        "kind": "ward",
+        "name": "Murungu",
+        "region": "Kigoma"
+      },
+      "finding": "No exact same-kind/name reference feature anywhere within the exact-name region scope",
+      "proposedReferenceId": null
+    },
+    {
+      "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:0579fa927f3733fa416af725b4234f56748fc2e1ba0f8873f4bdb5dd3cf623a0",
+      "sourceRow": 2542,
+      "sourceCodes": {
+        "const": "2",
+        "counc": "23",
+        "dist": "03",
+        "div": "1",
+        "reg": "16",
+        "ward": "162"
+      },
+      "sourcePath": {
+        "constituency": "Kigoma Mjini",
+        "council": "Halmashauri ya Manispaa Kigoma Ujiji",
+        "district": "Kigoma",
+        "division": "Kigoma Kaskazini",
+        "kind": "ward",
+        "name": "Kigoma",
+        "region": "Kigoma"
+      },
+      "finding": "No exact same-kind/name reference feature anywhere within the exact-name region scope",
+      "proposedReferenceId": null
+    }
+  ],
+  "collapsedDuplicateEvidence": {
+    "referenceMetadata": [
+      {
+        "sourceRow": 3455,
+        "reason": "Duplicate canonical region+council+ward key; first retained",
+        "matchesRow": 3442,
+        "name": "Mjimwema",
+        "council": "NJOMBE TOWN COUNCIL"
+      }
+    ],
+    "sourceEvidence": [
+      {
+        "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:72c705baa1c9fc4d2650f9d8002729169f9cf88fc02ec864d764e058a00eef55",
+        "sourceRow": 3145,
+        "sourceName": "Mjimwema",
+        "referenceId": "tz2022:w:njombe/njombe-town-council/mjimwema",
+        "referenceName": "Mjimwema",
+        "otherNbsFeatureAlreadyHasThisPathCandidate": [
+          "nbs-2022-ward-shapefiles:feature:a2865eca957d075397745bc249816586f314bf64127cbbf2319dac5df85e3ec2"
+        ]
+      }
+    ],
+    "note": "The source distinguishes Mjimwema under Njombe Town and Makambako Town. The raw reference records one canonical-key duplicate collapse. The existing retained ID is not reassigned."
+  },
+  "featureCountAccounting": {
+    "rawReference": 4331,
+    "retiredCouncilAggregates": 3,
+    "activeReference": 4328,
+    "source": 4344,
+    "sourceMinusActiveReference": 16,
+    "regionDeltas": {
+      "Kilimanjaro": 1,
+      "Pwani": 11,
+      "Ruvuma": 1,
+      "Kigoma": 2,
+      "Njombe": 1
+    },
+    "countCompatibleFindings": {
+      "BagamoyoNamesAbsent": 11,
+      "additionalAbsentNames": 4,
+      "collapsedSecondMjimwema": 1
+    },
+    "warning": "This reconciles observed counts and evidence categories. It is not a migration recipe, proof of every spelling correspondence, or permission to reparent an existing ID."
+  },
+  "unmatchedNamesWithinAlignedParentPaths": [
+    {
+      "sourceCodes": [
+        "01",
+        "04",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Chamwino",
+      "referenceCouncilId": "tz2022:c:dodoma/chamwino-district-council",
+      "referenceCouncilName": "CHAMWINO DISTRICT COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:d23b7f56020d8bbf824695d71282bc55f73a22a74fb43e1a7d6480ee25bb6de6",
+          "sourceRow": 105,
+          "name": "Nghaheleze"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:dodoma/chamwino-district-council/nghahelezi",
+          "name": "Nghahelezi",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "02",
+        "01",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Monduli",
+      "referenceCouncilId": "tz2022:c:arusha/monduli-district-council",
+      "referenceCouncilName": "MONDULI DISTRICT COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:e97462cef83c27658f62c830417f103d4f7a7a56ae3e26662029d0fc573696b7",
+          "sourceRow": 219,
+          "name": "Lashaine"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:arusha/monduli-district-council/10-lashaine",
+          "name": "10.. Lashaine",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "02",
+        "02",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Meru",
+      "referenceCouncilId": "tz2022:c:arusha/meru-district-council",
+      "referenceCouncilName": "MERU DISTRICT COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:e32819e65cde83a62985ecbcd17cdfc38335a87de910faf0a8b5c6db6aefbeb0",
+          "sourceRow": 240,
+          "name": "Usa River"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:arusha/meru-district-council/usariver",
+          "name": "Usariver",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "02",
+        "02",
+        "21"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Arusha",
+      "referenceCouncilId": "tz2022:c:arusha/arusha-district-council",
+      "referenceCouncilName": "ARUSHA DISTRICT COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:b6edc51a18fb10604233956f77c493cc7a17b19b51f05a409dbe6927f60a48eb",
+          "sourceRow": 268,
+          "name": "Moivo"
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:c9955c60bfc98ee38ccdf8abed16bc7f2ad752f2edfd3cf2b3cf322f42dfbde9",
+          "sourceRow": 263,
+          "name": "Oldonyowas"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:arusha/arusha-district-council/13-moivo",
+          "name": "13.. Moivo",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:w:arusha/arusha-district-council/oldonyowass",
+          "name": "Oldonyowass",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "02",
+        "03",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Longido",
+      "referenceCouncilId": "tz2022:c:arusha/longido-district-council",
+      "referenceCouncilName": "LONGIDO DISTRICT COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:24197f3a4351310a1a581081ebd4d99016406d3d0c206f7268efdee2a0311a62",
+          "sourceRow": 282,
+          "name": "Matale"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:arusha/longido-district-council/matale-a",
+          "name": "Matale A",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "02",
+        "04",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Karatu",
+      "referenceCouncilId": "tz2022:c:arusha/karatu-district-council",
+      "referenceCouncilName": "KARATU DISTRICT COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:72ce51e9766c6fc7e1752c6f768e5ad900f3405d462f9546dedcecb4fbf89f63",
+          "sourceRow": 305,
+          "name": "Oldean"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:arusha/karatu-district-council/oldeani",
+          "name": "Oldeani",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "02",
+        "05",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Ngorongoro",
+      "referenceCouncilId": "tz2022:c:arusha/ngorongoro-district-council",
+      "referenceCouncilName": "NGORONGORO DISTRICT COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:39ba4a7a2ce3e707d4a3a92d3b28b81af135a35058b36e6fc359880ed7d33670",
+          "sourceRow": 318,
+          "name": "Oloirien/Magaiduru"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:arusha/ngorongoro-district-council/olorien-magaiduru",
+          "name": "Olorien/Magaiduru",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "03",
+        "04",
+        "13"
+      ],
+      "sourceCouncilName": "Halmashauri ya Manispaa ya Moshi",
+      "referenceCouncilId": "tz2022:c:kilimanjaro/moshi-municipal-council",
+      "referenceCouncilName": "Moshi Municipal Council",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:d05e681f54556446836014b9583ac0aee3dbcf9ec32427ceff852d48b3109802",
+          "sourceRow": 460,
+          "name": "Kiborloni (Kiboriloni)"
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:d0c2ddc9597dbefd6800dda1dc4e3fa7939e81d2f503c8b91fab2ef47256a0f7",
+          "sourceRow": 447,
+          "name": "Kilimanjaro"
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:e3a2962fbdf5fabbbf6493fa64b721cb090bb03a07a46ea071f3d2ca4b27bd26",
+          "sourceRow": 454,
+          "name": "Longuo \"B\""
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:kilimanjaro/moshi-municipal-council/kiborloni",
+          "name": "Kiborloni",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:w:kilimanjaro/moshi-municipal-council/longuo-b",
+          "name": "Longuo ‘B’",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "04",
+        "01",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Lushoto",
+      "referenceCouncilId": "tz2022:c:tanga/lushoto-district-council",
+      "referenceCouncilName": "Lushoto District Council",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:19edb1a021421b228d4230ff05dfa8037d043c61fdf3780f09f4bc0cfc549bad",
+          "sourceRow": 562,
+          "name": "Dule \"M\""
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:d7ae37d8d6c1a9c2b1bfd4cf6c78cc9694ff2df1827280cad6858a662c2a9ba5",
+          "sourceRow": 553,
+          "name": "Shangayu"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:tanga/lushoto-district-council/dule-m",
+          "name": "Dule ‘M’",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:w:tanga/lushoto-district-council/shagayu",
+          "name": "Shagayu",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "04",
+        "01",
+        "21"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Bumbuli",
+      "referenceCouncilId": "tz2022:c:tanga/bumbuli-district-council",
+      "referenceCouncilName": "Bumbuli District Council",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:eb511c8eedcda652213898956ce5c173bd39b9451b41308c07114cbcddb6ea31",
+          "sourceRow": 572,
+          "name": "Dule \"B\""
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:tanga/bumbuli-district-council/dule-b",
+          "name": "\"Dule \"\"B\"\"\"",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "04",
+        "03",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Muheza",
+      "referenceCouncilId": "tz2022:c:tanga/muheza-district-council",
+      "referenceCouncilName": "Muheza District Council",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:ce961437946cdb5a7e766dd4fc1a7a9097fa7a919d0b95fa0dfe9a8b49928200",
+          "sourceRow": 643,
+          "name": "Kwemkabara"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:tanga/muheza-district-council/kwemkabala",
+          "name": "Kwemkabala",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "05",
+        "01",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Kilosa",
+      "referenceCouncilId": "tz2022:c:morogoro/kilosa-district-council",
+      "referenceCouncilName": "KILOSA DISTRICT COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:275c0dd8d4a0e83d7e6bd46f61dbd6ecf7caa5d16cf40eadad69e2773fc9f758",
+          "sourceRow": 794,
+          "name": "Kimamba \"B\""
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:5ebb37e593b4addd90297ba20f5a8ddb7b6e759d265e28d06c0aa29a07db9a39",
+          "sourceRow": 798,
+          "name": "Mbumi"
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:7d27dd713148c41f2d933a584d952235aa5b8e3a056a8abf6a8662c841e83256",
+          "sourceRow": 793,
+          "name": "Kimamba \"A\""
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:e16b5d0864f2f51b6e7c4719620fb3e2364636b836fb28613af114c987cac8df",
+          "sourceRow": 792,
+          "name": "Chanzuru"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:morogoro/kilosa-district-council/14-chanzuru",
+          "name": "14' Chanzuru",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:w:morogoro/kilosa-district-council/20-mbumi",
+          "name": "20' Mbumi",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:w:morogoro/kilosa-district-council/kimamba-a",
+          "name": "Kimamba A",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:w:morogoro/kilosa-district-council/kimamba-b",
+          "name": "Kimamba B",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "05",
+        "02",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Morogoro",
+      "referenceCouncilId": "tz2022:c:morogoro/morogoro-district-council",
+      "referenceCouncilName": "MOROGORO DISTRICT COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:26934b979dd0fb075da35751b22de11faa80e7cd428b759b44e9092f8d9e183e",
+          "sourceRow": 834,
+          "name": "Kibungo Juu"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:morogoro/morogoro-district-council/kibungo",
+          "name": "Kibungo",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "05",
+        "03",
+        "22"
+      ],
+      "sourceCouncilName": "Halmashauri ya Mji Ifakara",
+      "referenceCouncilId": "tz2022:c:morogoro/ifakara-town-council",
+      "referenceCouncilName": "IFAKARA TOWN COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:ba3c4c298540715c143cccf704f53a205cc55c4a2b7f1f645c2cb0de1fc36eaa",
+          "sourceRow": 913,
+          "name": "Viwanja Sitini"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:morogoro/ifakara-town-council/viwanjasitini",
+          "name": "Viwanjasitini",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "05",
+        "04",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Ulanga",
+      "referenceCouncilId": "tz2022:c:morogoro/ulanga-district-council",
+      "referenceCouncilName": "ULANGA DISTRICT COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:183e1b04de70977599cb5c72e8d7a43a81199495b96e24d5849c13e71d9d1699",
+          "sourceRow": 925,
+          "name": "Mahenge"
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:c454fe3c6ead0814319d462281157a9733335cd4d62a0270ce3881b0cd5a48e4",
+          "sourceRow": 915,
+          "name": "Chilombora"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:morogoro/ulanga-district-council/chilombola",
+          "name": "Chilombola",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:w:morogoro/ulanga-district-council/mahenge-mjini",
+          "name": "Mahenge Mjini",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "06",
+        "03",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Kisarawe",
+      "referenceCouncilId": "tz2022:c:pwani/kisarawe-district-council",
+      "referenceCouncilName": "KISARAWE DISTRICT COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:4c2ec8b0e8dc0218ec79479ba3ec3b237370275791ac6010cabdf7f3231cdbaf",
+          "sourceRow": 1063,
+          "name": "Vikumbulu"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:pwani/kisarawe-district-council/vikumburu",
+          "name": "Vikumburu",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "08",
+        "03",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Nachingwea",
+      "referenceCouncilId": "tz2022:c:lindi/nachingwea-district-council",
+      "referenceCouncilName": "NACHINGWEA DISTRICT COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:9a2f5c59535a07d715ebc73a76d56754e4928e57bba4a71bb1384c774837c433",
+          "sourceRow": 1337,
+          "name": "Rahaleo (Raha Leo)"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:lindi/nachingwea-district-council/raha-leo",
+          "name": "Raha leo",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "08",
+        "05",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Ruangwa",
+      "referenceCouncilId": "tz2022:c:lindi/ruangwa-district-council",
+      "referenceCouncilName": "RUANGWA DISTRICT COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:314dc5896d8fbe13d62e67877077a21c3832e878a80033bd41ce9d2555c53a85",
+          "sourceRow": 1371,
+          "name": "Mbwemkuru"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:lindi/ruangwa-district-council/mbwemkuru-machang-anja",
+          "name": "Mbwemkuru (Machang'anja)",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "09",
+        "02",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Newala",
+      "referenceCouncilId": "tz2022:c:mtwara/newala-district-council",
+      "referenceCouncilName": "NEWALA DISTRICT COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:677269f4d9a95571994b6a92bf583c138d61c447dd5b35a74ba3c03de534828e",
+          "sourceRow": 1444,
+          "name": "Kitangali"
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:e69ff2a9bb9e9f7b621e9ee575dd20ba84bed4c9fd0f5baab604ad7cc305200b",
+          "sourceRow": 1456,
+          "name": "Mdimba Mpelempele"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:mtwara/newala-district-council/kitangari",
+          "name": "Kitangari",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:w:mtwara/newala-district-council/mdimba-mpelepele",
+          "name": "Mdimba Mpelepele",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "09",
+        "03",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Masasi",
+      "referenceCouncilId": "tz2022:c:mtwara/masasi-district-council",
+      "referenceCouncilName": "MASASI DISTRICT COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:fac5ddaedd863b72c792159f0dc2563a6c1272d75a1ff4e94bb6d73d74aecadf",
+          "sourceRow": 1500,
+          "name": "Makong'onda"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:mtwara/masasi-district-council/makong-onda",
+          "name": "Makong’onda",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "10",
+        "02",
+        "23"
+      ],
+      "sourceCouncilName": "Halmashauri ya Manispaa ya Songea",
+      "referenceCouncilId": "tz2022:c:ruvuma/songea-municipal-council",
+      "referenceCouncilName": "SONGEA MUNICIPAL COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:bf871e8fa28865d79d8504bba2ddb4030ad7638f9d82f9280976f652d28232ae",
+          "sourceRow": 1640,
+          "name": "Ruvuma"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "10",
+        "03",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Mbinga",
+      "referenceCouncilId": "tz2022:c:ruvuma/mbinga-district-council",
+      "referenceCouncilName": "MBINGA DISTRICT COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:6226aac53bf9d3bd6d95543790293b6d7847cf54dcf7fbdcc02a0a1067ad4618",
+          "sourceRow": 1656,
+          "name": "Kihangimahuka"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:ruvuma/mbinga-district-council/kihangi-mahuka",
+          "name": "Kihangi Mahuka",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "11",
+        "01",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Iringa",
+      "referenceCouncilId": "tz2022:c:iringa/iringa-district-council",
+      "referenceCouncilName": "Iringa District Council",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:2c61db901faea4f4ab53d4d17eaec8111bd8d79a928b142065bbbb7daa266bb9",
+          "sourceRow": 1759,
+          "name": "Kising'a"
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:6747e0c1af9e46267d91ded8b28075866bc6927251901787705d8f47451c061f",
+          "sourceRow": 1762,
+          "name": "Malengamakali"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:iringa/iringa-district-council/19-malengamakali",
+          "name": "19.. Malengamakali",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:w:iringa/iringa-district-council/kising-a",
+          "name": "Kising’a",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "12",
+        "02",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Mbeya",
+      "referenceCouncilId": "tz2022:c:mbeya/mbeya-district-council",
+      "referenceCouncilName": "MBEYA DISTRICT COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:406c18e57b9aa12bc3307aa3f512ca95e0003eb7b788f5da50cc0ce217a98254",
+          "sourceRow": 1878,
+          "name": "Izyira"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:mbeya/mbeya-district-council/izyra",
+          "name": "Izyra",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "13",
+        "01",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Iramba",
+      "referenceCouncilId": "tz2022:c:singida/iramba-district-council",
+      "referenceCouncilName": "IRAMBA DISTRICT COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:251855a978f4ac233842f43a96de1fa816ee1399a402b70f68ff1c6bb82ad1b4",
+          "sourceRow": 2033,
+          "name": "Old Kiomboi"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:singida/iramba-district-council/old-kiomboi",
+          "name": "Old-Kiomboi",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "14",
+        "02",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Igunga",
+      "referenceCouncilId": "tz2022:c:tabora/igunga-district-council",
+      "referenceCouncilName": "IGUNGA DISTRICT COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:493d2ff439a3d18a12a7fd7265e618e0fab816371e2607590354e1cd12e654e3",
+          "sourceRow": 2238,
+          "name": "Ibologelo"
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:ff86f494a5e973ea94b47a91b2ce64ff4b648b3e35532d85e48597430b27b739",
+          "sourceRow": 2219,
+          "name": "Mtungulu"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:tabora/igunga-district-council/iborogelo",
+          "name": "Iborogelo",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:w:tabora/igunga-district-council/mtunguru",
+          "name": "Mtunguru",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "14",
+        "04",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Urambo",
+      "referenceCouncilId": "tz2022:c:tabora/urambo-district-council",
+      "referenceCouncilName": "URAMBO DISTRICT COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:884b0d83ee1d83a6f559a1fb256bbfc5b40a0b4bbb17a2087e71400758f4fa0a",
+          "sourceRow": 2282,
+          "name": "Ugala"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:tabora/urambo-district-council/ugalla",
+          "name": "Ugalla",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "14",
+        "06",
+        "13"
+      ],
+      "sourceCouncilName": "Halmashauri ya Manispaa ya Tabora",
+      "referenceCouncilId": "tz2022:c:tabora/tabora-municipal-council",
+      "referenceCouncilName": "TABORA MUNICIPAL COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:8206f002a7ef0b15c10ece60b1e5ef3cda7e13890025cca678a8d1819d2845f0",
+          "sourceRow": 2316,
+          "name": "Tambukareli"
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:92b31f3f0888b8259d263e04b71f197a7abe26df2b32fac278edea1a97aa7a2a",
+          "sourceRow": 2342,
+          "name": "Kidongo Chekundu"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:tabora/tabora-municipal-council/kidongochekundu",
+          "name": "Kidongochekundu",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:w:tabora/tabora-municipal-council/tambuka-reli",
+          "name": "Tambuka-Reli",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "14",
+        "07",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Kaliua",
+      "referenceCouncilId": "tz2022:c:tabora/kaliua-district-council",
+      "referenceCouncilName": "KALIUA DISTRICT COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:9d935f3fb088b5d88728dcc8be322b1555dfc2d115fb3e5e2d02ab5994882a87",
+          "sourceRow": 2368,
+          "name": "Igombe Mkulu"
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:c8c1e5e89a68077232786b2cb535df111a99603b3704575da7f93c8a86b02a7e",
+          "sourceRow": 2361,
+          "name": "Mkindo (Kanindo)"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:tabora/kaliua-district-council/igombemkulu",
+          "name": "Igombemkulu",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:w:tabora/kaliua-district-council/mkindo",
+          "name": "Mkindo",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "16",
+        "01",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Kibondo",
+      "referenceCouncilId": "tz2022:c:kigoma/kibondo-district-council",
+      "referenceCouncilName": "KIBONDO DISTRICT COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:9097bf38cc30793dc57a13b1c0b5dd991153dab0ed158db5a81d64d18d51a0dc",
+          "sourceRow": 2471,
+          "name": "Murungu"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "18",
+        "02",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Bukoba",
+      "referenceCouncilId": "tz2022:c:kagera/bukoba-district-council",
+      "referenceCouncilName": "BUKOBA DISTRICT COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:2cd7c6172183d7c16415ae7d94922be54242c171fb253fadfe5e5e1d6520ce09",
+          "sourceRow": 2638,
+          "name": "Kanyengereko"
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:a87b7541b7e31c821503d4f3f221c18e8b4f99b1d7562a479fbc8c92840ffc42",
+          "sourceRow": 2653,
+          "name": "Kikomero"
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:b2b0636ab1b8ad3d59f30391731b1ce2f788b7e057bd917403f805c1778b4b08",
+          "sourceRow": 2633,
+          "name": "Buhendangabo"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:kagera/bukoba-district-council/behendangabo",
+          "name": "Behendangabo",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:w:kagera/bukoba-district-council/kanyangereko",
+          "name": "Kanyangereko",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:w:kagera/bukoba-district-council/kikomelo",
+          "name": "Kikomelo",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "19",
+        "05",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Sengerema",
+      "referenceCouncilId": "tz2022:c:mwanza/sengerema-district-council",
+      "referenceCouncilName": "Sengerema District Council",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:1e6439df53246d442e6b974eac2f5a1f2e67bcedda13b6a754be1dd06c856ad3",
+          "sourceRow": 4132,
+          "name": "Nyatukala"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:mwanza/sengerema-district-council/nyatukara",
+          "name": "Nyatukara",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "20",
+        "01",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Tarime",
+      "referenceCouncilId": "tz2022:c:mara/tarime-district-council",
+      "referenceCouncilName": "Tarime District Council",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:167fb41208e0c67a991e2f16161a4e97851b302d75dc18205d357cc499fadd00",
+          "sourceRow": 2812,
+          "name": "Nyansicha"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:mara/tarime-district-council/nyansincha",
+          "name": "Nyansincha",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "20",
+        "02",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Serengeti",
+      "referenceCouncilId": "tz2022:c:mara/serengeti-district-council",
+      "referenceCouncilName": "Serengeti District Council",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:0f559b4d8fa49c62c0f6be7a8c4d7bb40e0cdfef4aa86af13b89b59829e02228",
+          "sourceRow": 2860,
+          "name": "Isenye"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:mara/serengeti-district-council/issenye",
+          "name": "Issenye",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "22",
+        "01",
+        "22"
+      ],
+      "sourceCouncilName": "Halmashauri ya Mji wa Njombe",
+      "referenceCouncilId": "tz2022:c:njombe/njombe-town-council",
+      "referenceCouncilName": "NJOMBE TOWN COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:ff9489e762b7d49f39014dbb7a65d9059437039acf4da77290b67117016d733c",
+          "sourceRow": 3143,
+          "name": "Utalingolo"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:njombe/njombe-town-council/kitandililo",
+          "name": "Kitandililo",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:njombe/njombe-town-council/kitisi",
+          "name": "Kitisi",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:njombe/njombe-town-council/kivavi",
+          "name": "Kivavi",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:njombe/njombe-town-council/lyamkena",
+          "name": "Lyamkena",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:njombe/njombe-town-council/maguvani",
+          "name": "Maguvani",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:njombe/njombe-town-council/mahongole",
+          "name": "Mahongole",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:njombe/njombe-town-council/majengo",
+          "name": "Majengo",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:njombe/njombe-town-council/makambako",
+          "name": "Makambako",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:njombe/njombe-town-council/mlowa",
+          "name": "Mlowa",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:njombe/njombe-town-council/mwembetogwa",
+          "name": "Mwembetogwa",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:njombe/njombe-town-council/utalingoro",
+          "name": "Utalingoro",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:w:njombe/njombe-town-council/utengule",
+          "name": "Utengule",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "22",
+        "04",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Wanging'ombe",
+      "referenceCouncilId": "tz2022:c:njombe/wanging-ombe-district-council",
+      "referenceCouncilName": "Wanging'ombe District Council",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:66e29ed1424d0ce6ba238ff500b182dc2cfe11b19d0ffc38bab3c418e7f215f6",
+          "sourceRow": 3208,
+          "name": "Kipengele(Kipengere)"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:njombe/wanging-ombe-district-council/kipengele",
+          "name": "Kipengele",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "23",
+        "01",
+        "21"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Nsimbo",
+      "referenceCouncilId": "tz2022:c:katavi/nsimbo-district-council",
+      "referenceCouncilName": "NSIMBO DISTRICT COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:katavi/nsimbo-district-council/bulamata",
+          "name": "Bulamata",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:katavi/nsimbo-district-council/ikola",
+          "name": "Ikola",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:katavi/nsimbo-district-council/ilangu",
+          "name": "Ilangu",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:katavi/nsimbo-district-council/ipwaga",
+          "name": "Ipwaga",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:katavi/nsimbo-district-council/isengule",
+          "name": "Isengule",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:katavi/nsimbo-district-council/kabungu",
+          "name": "Kabungu",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:katavi/nsimbo-district-council/kapalamsenga",
+          "name": "Kapalamsenga",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:katavi/nsimbo-district-council/karema",
+          "name": "Karema",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:katavi/nsimbo-district-council/kasekese",
+          "name": "Kasekese",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:katavi/nsimbo-district-council/katuma",
+          "name": "Katuma",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:katavi/nsimbo-district-council/mishamo",
+          "name": "Mishamo",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:katavi/nsimbo-district-council/mnyagala",
+          "name": "Mnyagala",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:katavi/nsimbo-district-council/mpandandogo",
+          "name": "Mpandandogo",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:katavi/nsimbo-district-council/mwese",
+          "name": "Mwese",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:katavi/nsimbo-district-council/sibwesa",
+          "name": "Sibwesa",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:katavi/nsimbo-district-council/tongwe",
+          "name": "Tongwe",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "24",
+        "01",
+        "22"
+      ],
+      "sourceCouncilName": "Halmashauri ya Mji wa Bariadi",
+      "referenceCouncilId": "tz2022:c:simiyu/bariadi-town-council",
+      "referenceCouncilName": "BARIADI TOWN COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:simiyu/bariadi-town-council/budalabujiga",
+          "name": "Budalabujiga",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:simiyu/bariadi-town-council/bumera",
+          "name": "Bumera",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:simiyu/bariadi-town-council/chinamili",
+          "name": "Chinamili",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:simiyu/bariadi-town-council/ikindilo",
+          "name": "Ikindilo",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:simiyu/bariadi-town-council/kinang-weli",
+          "name": "Kinang'weli",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:simiyu/bariadi-town-council/lagangabilili",
+          "name": "Lagangabilili",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:simiyu/bariadi-town-council/luguru",
+          "name": "Luguru",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:simiyu/bariadi-town-council/mbita",
+          "name": "Mbita",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:simiyu/bariadi-town-council/mhunze",
+          "name": "Mhunze",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:simiyu/bariadi-town-council/migato",
+          "name": "Migato",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:simiyu/bariadi-town-council/mwalushu",
+          "name": "Mwalushu",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:simiyu/bariadi-town-council/mwamapalala",
+          "name": "Mwamapalala",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:simiyu/bariadi-town-council/mwamtani",
+          "name": "Mwamtani",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:simiyu/bariadi-town-council/mwaswale",
+          "name": "Mwaswale",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:simiyu/bariadi-town-council/ndolelezi",
+          "name": "Ndolelezi",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:simiyu/bariadi-town-council/nhobora",
+          "name": "Nhobora",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:simiyu/bariadi-town-council/nkoma",
+          "name": "Nkoma",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:simiyu/bariadi-town-council/nkuyu",
+          "name": "Nkuyu",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:simiyu/bariadi-town-council/nyamalapa",
+          "name": "Nyamalapa",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:simiyu/bariadi-town-council/sagata",
+          "name": "Sagata",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:simiyu/bariadi-town-council/sawida",
+          "name": "Sawida",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:simiyu/bariadi-town-council/zagayu",
+          "name": "Zagayu",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "25",
+        "01",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Geita",
+      "referenceCouncilId": "tz2022:c:geita/geita-district-council",
+      "referenceCouncilName": "GEITA DISTRICT COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:13bc146363e6a47ad38e577f6bc9a3551c5beaaf8556b1c1c535bab0ee11977b",
+          "sourceRow": 3438,
+          "name": "Lwamgasa"
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:47dbc79ae806aa38151edabed088cdabfa24d5d1a62a7bcb39f154dd2f34c7ab",
+          "sourceRow": 3423,
+          "name": "Lwezera"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:geita/geita-district-council/lwenzera",
+          "name": "Lwenzera",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:w:geita/geita-district-council/rwamgasa",
+          "name": "Rwamgasa",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "25",
+        "01",
+        "22"
+      ],
+      "sourceCouncilName": "Halmashauri ya Mji Geita",
+      "referenceCouncilId": "tz2022:c:geita/geita-town-council",
+      "referenceCouncilName": "GEITA TOWN COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:geita/geita-town-council/bukwimba",
+          "name": "Bukwimba",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:geita/geita-town-council/busolwa",
+          "name": "Busolwa",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:geita/geita-town-council/izunya",
+          "name": "Izunya",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:geita/geita-town-council/kaboha",
+          "name": "Kaboha",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:geita/geita-town-council/kafita",
+          "name": "Kafita",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:geita/geita-town-council/kakora",
+          "name": "Kakora",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:geita/geita-town-council/kharumwa",
+          "name": "Kharumwa",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:geita/geita-town-council/mwingiro",
+          "name": "Mwingiro",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:geita/geita-town-council/nundu",
+          "name": "Nundu",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:geita/geita-town-council/nyabulanda",
+          "name": "Nyabulanda",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:geita/geita-town-council/nyamtukuza",
+          "name": "Nyamtukuza",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:geita/geita-town-council/nyang-hwale",
+          "name": "Nyang'hwale",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:geita/geita-town-council/nyijundu",
+          "name": "Nyijundu",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:geita/geita-town-council/nyugwa",
+          "name": "Nyugwa",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        },
+        {
+          "id": "tz2022:w:geita/geita-town-council/shabaka",
+          "name": "Shabaka",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": true
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "25",
+        "05",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Chato",
+      "referenceCouncilId": "tz2022:c:geita/chato-district-council",
+      "referenceCouncilName": "Chato District Council",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:14dd3c20aa058bb2183c1fc088c235beff05195c8c4d6149d490654e3e4036ba",
+          "sourceRow": 3527,
+          "name": "IIyamchele"
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:4654e5458468fb2bcf782950312b2a39efae7fef8d1cd9565589b613c7991d05",
+          "sourceRow": 3531,
+          "name": "Butengorumasa"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:geita/chato-district-council/butengo-rumasa",
+          "name": "Butengo rumasa",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:w:geita/chato-district-council/ilyamchele",
+          "name": "Ilyamchele",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "26",
+        "02",
+        "11"
+      ],
+      "sourceCouncilName": "Halmashauri ya Wilaya ya Songwe",
+      "referenceCouncilId": "tz2022:c:songwe/songwe-district-council",
+      "referenceCouncilName": "Songwe District Council",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:b12336a59f8b93c5c52f2481681d962ac0f66600468589d26c0bced3f81462c1",
+          "sourceRow": 3578,
+          "name": "Chang'ombe"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:w:songwe/songwe-district-council/chang-ombe",
+          "name": "Chang’ombe",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "52",
+        "01",
+        "12"
+      ],
+      "sourceCouncilName": "Baraza la Mji Kati",
+      "referenceCouncilId": "tz2022:c:kusini-unguja/kati-town-council",
+      "referenceCouncilName": "Kati Town Council",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:023789cf56d20d1f17fd5b01a66e69dee23f8614df7997f19feba0e5f218bf9c",
+          "sourceRow": 3719,
+          "name": "Kijibwe Mtu"
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:393d7bc9dbc84581666101193f1cd9f7982aa5001c7742f4edb6cec0b61fad0a",
+          "sourceRow": 3707,
+          "name": "Kiboje Muembe Shauri"
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:f0c0c7112ab07775963bb7baefdc6279f0212e5fc23a4635982d05f480aa7a9a",
+          "sourceRow": 3735,
+          "name": "Zuwiyani"
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:f12e84455f9fa96980f64d358c281d24519fb3cf953c17d53fb274a3c9b9a6cd",
+          "sourceRow": 3734,
+          "name": "Ndijani Muembe Punda"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:s:kusini-unguja/kati-town-council/kiboje-mwembeshauri",
+          "name": "Kiboje Mwembeshauri",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:s:kusini-unguja/kati-town-council/kijibwemtu",
+          "name": "Kijibwemtu",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:s:kusini-unguja/kati-town-council/ndijani-mwembepunda",
+          "name": "Ndijani Mwembepunda",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:s:kusini-unguja/kati-town-council/zawiyani",
+          "name": "Zawiyani",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "53",
+        "01",
+        "13"
+      ],
+      "sourceCouncilName": "Baraza la Manispaa Mjini",
+      "referenceCouncilId": "tz2022:c:mjini-magharibi/mjini-municipal-council",
+      "referenceCouncilName": "MJINI MUNICIPAL COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:2cee6a0f0f83a83312422264cfed996e245b808c295594f8e082ff46d79040dc",
+          "sourceRow": 3813,
+          "name": "Muembe Shauri"
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:3249820b95004d5f2209c78e74210422acdf7bdcf2ff166e8b33074263d86950",
+          "sourceRow": 3787,
+          "name": "Mwembe Makumbi"
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:a4ec9983f9a8008989151a2e9dae42b81e9bd7f4bbd7cf5785356ac2c5388c22",
+          "sourceRow": 3818,
+          "name": "Kisima Majongoo"
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:f9473e4aec1e9fcf95e9753aac178f1b68742cddedbb07d3d2c602f043215f0e",
+          "sourceRow": 3811,
+          "name": "Muembeladu"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:s:mjini-magharibi/mjini-municipal-council/kisimamajongoo",
+          "name": "Kisimamajongoo",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:s:mjini-magharibi/mjini-municipal-council/muembeshauri",
+          "name": "Muembeshauri",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:s:mjini-magharibi/mjini-municipal-council/mwembeladu",
+          "name": "Mwembeladu",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:s:mjini-magharibi/mjini-municipal-council/mwembemakumbi",
+          "name": "Mwembemakumbi",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "53",
+        "02",
+        "13"
+      ],
+      "sourceCouncilName": "Baraza la Manispaa Magharibi A",
+      "referenceCouncilId": "tz2022:c:mjini-magharibi/magharibi-a-municipal-council",
+      "referenceCouncilName": "Magharibi A Municipal Council",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:14f15d81653efb05626bd8d62b26910aa60ac8cf8cdd1a3a2c686578d529b1c1",
+          "sourceRow": 3856,
+          "name": "Kwagoa"
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:327d429045c56e7c362ed41187f6947c1e763d16e03e38131b693d458902dde8",
+          "sourceRow": 3853,
+          "name": "Sharifumsa"
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:48f6709dd282c15299e6d58006fc077371ef1a4b70f5cb7ecd9c7f4690c495c6",
+          "sourceRow": 3840,
+          "name": "Muwembemchomeke"
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:91690858cbb9887990c42e3aa386e509479bc4b5e29f8ee275cf176de8a64875",
+          "sourceRow": 3844,
+          "name": "Mtoni Chem Chem"
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:c5c9a78d06414736932e946c55f94912d877809b9e5f104c76ef9639d3f25509",
+          "sourceRow": 3831,
+          "name": "Chemuchem"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:s:mjini-magharibi/magharibi-a-municipal-council/chemchem",
+          "name": "Chemchem",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:s:mjini-magharibi/magharibi-a-municipal-council/kwa-goa",
+          "name": "Kwa Goa",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:s:mjini-magharibi/magharibi-a-municipal-council/mtoni-chemchem",
+          "name": "Mtoni ChemChem",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:s:mjini-magharibi/magharibi-a-municipal-council/muembe-mchomeke",
+          "name": "Muembe Mchomeke",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:s:mjini-magharibi/magharibi-a-municipal-council/sharifu-msa",
+          "name": "Sharifu Msa",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "53",
+        "03",
+        "01"
+      ],
+      "sourceCouncilName": "Baraza la Manispaa Magharibi B",
+      "referenceCouncilId": "tz2022:c:mjini-magharibi/magharibi-b-municipal-council",
+      "referenceCouncilName": "Magharibi B Municipal Council",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:7389cf3d07195247a2ca4e8cb8007a64ce7e2d5c4f41e42e15f123a1d7166f21",
+          "sourceRow": 3889,
+          "name": "Kwamchina"
+        },
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:bf8df57d2874cfc3801489bf7a2efb73543052d8bfe8912d90922e41faa7dbef",
+          "sourceRow": 3886,
+          "name": "Kiembe Samaki"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:s:mjini-magharibi/magharibi-b-municipal-council/kiembesamaki",
+          "name": "Kiembesamaki",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        },
+        {
+          "id": "tz2022:s:mjini-magharibi/magharibi-b-municipal-council/kwa-mchina",
+          "name": "Kwa Mchina",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    },
+    {
+      "sourceCodes": [
+        "55",
+        "02",
+        "12"
+      ],
+      "sourceCouncilName": "Baraza la Mji Mkoani",
+      "referenceCouncilId": "tz2022:c:kusini-pemba/mkoani-town-council",
+      "referenceCouncilName": "MKOANI TOWN COUNCIL",
+      "sourceNamesWithoutAnExactPathMatch": [
+        {
+          "sourceFeatureId": "nbs-2022-ward-shapefiles:feature:a55af3a3217df394a385d07a6cea3845e2c87d1ac6e667ec5eac01405ecf90c7",
+          "sourceRow": 3998,
+          "name": "Kisiwa Panza"
+        }
+      ],
+      "referenceNamesWithoutAnExactPathMatch": [
+        {
+          "id": "tz2022:s:kusini-pemba/mkoani-town-council/kisiwapanza",
+          "name": "Kisiwapanza",
+          "hasEvidenceUnderOneOfTheFourAbsentSourceCouncilLabels": false
+        }
+      ],
+      "fuzzyPairingApplied": false
+    }
+  ],
+  "displayNameCorrectionCandidate": {
+    "referenceId": "tz2022:c:shinyanga/shinyanga-distict-council",
+    "originalName": "Shinyanga Distict Council",
+    "proposedDisplayName": "Shinyanga District Council",
+    "existingIdMustRemainUnchanged": true,
+    "parentMustRemainUnchanged": true,
+    "rawSnapshotMustRemainUnchanged": true,
+    "evidence": "English spelling correction supported by literal source Wilaya/Shinyanga label and26 identical ward names; all geographic identity/type variants remain unresolved.",
+    "reviewState": "pending_review",
+    "applied": false
+  },
+  "existingIdentifiersChanged": 0,
+  "uuidAssignments": 0,
+  "parentAssignments": 0,
+  "activationAllowed": false
+}

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "contract": "mtaa-nbs-reference-inputs-v1",
+  "sourceUseApproval": "data/tanzania/source-use-approval-2026-12-02.json",
+  "nbs": {
+    "manifestSha256": "60e8829e984bbe3a469e9a142f6371b12b2d8b6be5cb8239a15526b6659c5b21",
+    "sourceManifestSha256": "86d9e54445be9e2e9fa41067d51f441d0bccc36e14f4810270fd958a5e1872ed",
+    "archiveSha256": "a81eecf5021d1904d2d57a3c5ea40b8c3f538cd5b227e8d68a302653a6d1466e",
+    "namespace": "nbs-2022-ward-shapefiles",
+    "version": "2022PHC-public-archive-inspected-2026-12-02",
+    "features": 4344,
+    "stagedFeatures": 4315,
+    "quarantinedFeatures": 29
+  },
+  "reference": {
+    "sha256": "c5b990b90058aa706c555121517cdae39363b57e0d1e843d42f46492a597600b",
+    "version": "2022-PHC-derived-v0.1",
+    "counts": {
+      "regions": 31,
+      "councils": 190,
+      "wards": 4331
+    }
+  },
+  "retirements": {
+    "sha256": "59079bd1d516798cc820231ad042de3eb2e9514c568799118adb8e7dd7f3fb53",
+    "dataVersion": "2022-PHC-derived-v0.2",
+    "retiredPlaces": 3,
+    "activeFeatures": 4328
+  },
+  "aliases": {
+    "sha256": "91cdf2e34e5f60f0bf7ab5eaa1922222e24dff1f500a5c123f622bfdeb53e929"
+  },
+  "note": "The reference and retirement files are externally supplied. Every ID is preserved; retired IDs are excluded from active candidates and never redirected. Parent-name discrepancies and missing councils remain review findings."
+}

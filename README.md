@@ -19,6 +19,9 @@ checksum-pinned official statistical geography with complete source codes and
 projected geometry references.
 The [reference reconciliation tool](docs/geography/REFERENCE_RECONCILIATION.md)
 prepares name candidates for review while preserving existing reference IDs.
+The [NBS-to-reference comparison](docs/geography/NBS_REFERENCE_RECONCILIATION.md)
+accounts for the council and feature coverage differences, preserves the
+retirement overlay, and lists unresolved parent/name evidence for review.
 These tools do not publish data or change the existing Python API. See the
 [compatibility and migration notes](docs/geography/MTAA_2_COMPATIBILITY.md).
 
