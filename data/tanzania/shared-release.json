@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "serviceContract": 1,
+  "postal": {
+    "path": "data/tanzania/postal-directory.json",
+    "version": "mtaa-postal-v1-dbaa4b932be2",
+    "sha256": "8073992a8f623ba6147085b407f30f8ed674aff9e0d68ee5d64a25f7613618d7",
+    "bytes": 890338,
+    "records": 3875
+  },
+  "administrativeService": {
+    "url": "https://makazi.io/api/geo/tanzania?v=1",
+    "version": "2022-PHC-derived-v0.2"
+  },
+  "discoveryService": {
+    "url": "https://makazi.io/api/geo/discovery",
+    "version": 1
+  }
+}

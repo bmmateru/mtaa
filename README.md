@@ -22,8 +22,12 @@ prepares name candidates for review while preserving existing reference IDs.
 The [NBS-to-reference comparison](docs/geography/NBS_REFERENCE_RECONCILIATION.md)
 accounts for the council and feature coverage differences, preserves the
 retirement overlay, and lists unresolved parent/name evidence for review.
-These tools do not publish data or change the existing Python API. See the
-[compatibility and migration notes](docs/geography/MTAA_2_COMPATIBILITY.md).
+These preparation tools preserve the existing Python API. The separately
+versioned [shared reference release](docs/geography/SHARED_REFERENCE_SERVICE.md)
+provides source-pinned postal name lookup and the current application API
+contracts. Postal reference names do not establish administrative membership,
+property coordinates, current official postcodes or reviewed listing addresses.
+See the [compatibility and migration notes](docs/geography/MTAA_2_COMPATIBILITY.md).
 
 [![Become a patron](pictures/become_a_patron_button.png)](https://www.patreon.com/kalebujordan)
 
@@ -185,3 +189,4 @@ All the credits to ;
 - [Reverse geocoder](https://github.com/Kalebu/reverse-geocoder)
 - [tanzaniageodata](https://github.com/Kijacode/tanzaniageodata)
 - [location-demographia](https://github.com/dbrax/location-demographia)
+
