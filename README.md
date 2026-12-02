@@ -14,9 +14,12 @@ source review before they can serve as a current administrative directory.
 
 The new [offline import tools](docs/geography/MTAA_LEGACY_IMPORT.md) verify the
 original CSV snapshot, retain provenance, and quarantine conflicting records.
+The [NBS ward archive adapter](docs/geography/NBS_WARD_STAGING.md) stages the
+checksum-pinned official statistical geography with complete source codes and
+projected geometry references.
 The [reference reconciliation tool](docs/geography/REFERENCE_RECONCILIATION.md)
 prepares name candidates for review while preserving existing reference IDs.
-Neither tool publishes data or changes the existing Python API. See the
+These tools do not publish data or change the existing Python API. See the
 [compatibility and migration notes](docs/geography/MTAA_2_COMPATIBILITY.md).
 
 [![Become a patron](pictures/become_a_patron_button.png)](https://www.patreon.com/kalebujordan)
